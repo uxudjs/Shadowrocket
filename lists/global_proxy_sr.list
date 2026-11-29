@@ -1,5 +1,5 @@
-# Updated time: 2026-11-28
-# Total rules: 53443
+# Updated time: 2026-11-29
+# Total rules: 53445
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -8370,6 +8370,7 @@ DOMAIN-SUFFIX,aiailah.com
 DOMAIN-SUFFIX,aichatting.net
 DOMAIN-SUFFIX,aichpoem.com
 DOMAIN-SUFFIX,aicoin.com
+DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,aidc.com.tw
 DOMAIN-SUFFIX,aiddata.org
 DOMAIN-SUFFIX,aidol.asia
@@ -17301,6 +17302,7 @@ DOMAIN-SUFFIX,danielmessana.com
 DOMAIN-SUFFIX,danilo.to
 DOMAIN-SUFFIX,danke4china.net
 DOMAIN-SUFFIX,danlambaovn.blogspot.fr
+DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,danmarkbeatsbydrdre.com
 DOMAIN-SUFFIX,danmeila.com
 DOMAIN-SUFFIX,dansmovies.com
