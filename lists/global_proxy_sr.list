@@ -1,5 +1,5 @@
-# Updated time: 2026-12-05
-# Total rules: 52093
+# Updated time: 2026-12-06
+# Total rules: 52102
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -954,6 +954,7 @@ DOMAIN,dthn-speedtest-02.brightspeed.com
 DOMAIN,dtmd-tc.wsqm.telekom-dienste.de
 DOMAIN,duliajan-speedtest.arrowebonline.com
 DOMAIN,duncan1.cabospeed.com
+DOMAIN,dus-rtr1.guwin.us
 DOMAIN,dus.wsqm.telekom-dienste.de
 DOMAIN,dynamic-cdn.cms.ayoba.me
 DOMAIN,dz2cdn1.dzone.com
@@ -1198,6 +1199,7 @@ DOMAIN,i1.xiaoyakankan.com
 DOMAIN,i2.xiaoyakankan.com
 DOMAIN,i3.xiaoyakankan.com
 DOMAIN,iad-eqx10-ookla-1.99.network
+DOMAIN,iad-rtr1.guwin.us
 DOMAIN,icdn.javxx.com
 DOMAIN,icms-image.slatic.net
 DOMAIN,icon.icepanel.io
@@ -1414,6 +1416,7 @@ DOMAIN,istanbul.sth.tr
 DOMAIN,itanetwork.brsserver.com.br
 DOMAIN,itvpnpmobile-a.akamaihd.net
 DOMAIN,ivry.testdebit.info
+DOMAIN,ixr01.ams.guwin.us
 DOMAIN,izm1speedtest.turktelekom.com.tr
 DOMAIN,izmit-speed.tbtnet.com.tr
 DOMAIN,jfe-cdn.qualtrics.com
@@ -1561,6 +1564,7 @@ DOMAIN,logos.composio.dev
 DOMAIN,logs.blip.net
 DOMAIN,lon-hex-speedtest.cloudconnx.net
 DOMAIN,lon-ix1-tptest1.31173.se
+DOMAIN,lon-rtr1.guwin.us
 DOMAIN,lon.as214402.net
 DOMAIN,los-angeles-speedtest.reliablesite.net
 DOMAIN,lsanca-speedtest-ookla-02.st.charter.com
@@ -3177,6 +3181,7 @@ DOMAIN,speedtest.dacomfibra.com
 DOMAIN,speedtest.dakshbroadband.com
 DOMAIN,speedtest.dal.hivelocity.net
 DOMAIN,speedtest.dal1.nitelusa.net
+DOMAIN,speedtest.dallas.xiber.net
 DOMAIN,speedtest.dashcloudly.com
 DOMAIN,speedtest.datafex.com.tr
 DOMAIN,speedtest.dataspindle.com
@@ -3673,6 +3678,7 @@ DOMAIN,speedtest.nocix.net
 DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
+DOMAIN,speedtest.novatelekom.com.tr
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
@@ -5324,6 +5330,7 @@ DOMAIN,waitlisted.co
 DOMAIN,wandi-6402.kxcdn.com
 DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
+DOMAIN,waw-rtr1.guwin.us
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,wctour-images.worldchess.com
 DOMAIN,wd-speedtest.homeplus.net.tw
@@ -35926,6 +35933,7 @@ DOMAIN-SUFFIX,open.com.hk
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,open.go.kr
 DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openaked.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn
@@ -40590,6 +40598,7 @@ DOMAIN-SUFFIX,search.video.yahoo.com
 DOMAIN-SUFFIX,search.xxx
 DOMAIN-SUFFIX,search.yahoo.co.jp
 DOMAIN-SUFFIX,search.yahoo.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searchtruth.com
 DOMAIN-SUFFIX,searx.ankha.ac
