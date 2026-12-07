@@ -1,5 +1,5 @@
-# Updated time: 2026-12-06
-# Total rules: 52102
+# Updated time: 2026-12-07
+# Total rules: 52110
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -25,6 +25,7 @@ DOMAIN,adkit.9pub.io
 DOMAIN,adn1speedtest.turktelekom.com.tr
 DOMAIN,adobeereg.com
 DOMAIN,aff.equalweb.com
+DOMAIN,affportal.bhphoto.com
 DOMAIN,aftermath.allpointsbroadband.net
 DOMAIN,afyonspeedtest.fixnet.com.tr
 DOMAIN,agb9r0ad.qllfkl.com
@@ -81,8 +82,6 @@ DOMAIN,app.groove.cm
 DOMAIN,app.groovefunnels.com
 DOMAIN,app.viral-loops.com
 DOMAIN,appassets.mvtdev.com
-DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
-DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,apps-static.route4me.com
 DOMAIN,apps.bazaarvoice.com
 DOMAIN,apps.paidy.com
@@ -93,7 +92,6 @@ DOMAIN,argalasti.skoultsos.eu
 DOMAIN,armageddon.uvensys.de
 DOMAIN,as-dash-uk-live.akamaized.net
 DOMAIN,as-hls-uk-live.akamaized.net
-DOMAIN,asahishimbun.sc.omtrdc.net
 DOMAIN,asanet.brsserver.com.br
 DOMAIN,asanet1.brsserver.com.br
 DOMAIN,asanettelecom1.brsserver.com.br
@@ -285,7 +283,6 @@ DOMAIN,bassoon-sg-1.violin.co.th
 DOMAIN,bbs.boingboing.net
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,bcbolthboa-a.akamaihd.net
-DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,before.good-apps.co
 DOMAIN,beijing.unicomtest.com
 DOMAIN,ber-tc.wsqm.telekom-dienste.de
@@ -409,6 +406,7 @@ DOMAIN,cdn.blogarama.com
 DOMAIN,cdn.bogos.io
 DOMAIN,cdn.boldmethod.com
 DOMAIN,cdn.boostcommerce.io
+DOMAIN,cdn.branch.io
 DOMAIN,cdn.brandfetch.io
 DOMAIN,cdn.britannica.com
 DOMAIN,cdn.builder.io
@@ -569,6 +567,7 @@ DOMAIN,cdn.northropgrumman.com
 DOMAIN,cdn.nperf.com
 DOMAIN,cdn.omnicalculator.com
 DOMAIN,cdn.one.store
+DOMAIN,cdn.onesignal.com
 DOMAIN,cdn.onetime.dog
 DOMAIN,cdn.onfastspring.com
 DOMAIN,cdn.pagefly.io
@@ -644,7 +643,6 @@ DOMAIN,cdn.stellarhosted.com
 DOMAIN,cdn.stonly.com
 DOMAIN,cdn.streamlabs.com
 DOMAIN,cdn.studio.f5.com
-DOMAIN,cdn.substack.com
 DOMAIN,cdn.sunofbeaches.com
 DOMAIN,cdn.super.com
 DOMAIN,cdn.svgator.com
@@ -755,6 +753,7 @@ DOMAIN,cdnstatic.w4nkr.com
 DOMAIN,cdntranscend.eventbrite.com
 DOMAIN,cdnweb.devolutions.net
 DOMAIN,cds.connatix.com
+DOMAIN,cellular-st.pttnz.com
 DOMAIN,cesu-hz.zjtelecom.com.cn
 DOMAIN,cesu-nb.zjtelecom.com.cn
 DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net
@@ -811,6 +810,7 @@ DOMAIN,components.justanswer.com
 DOMAIN,components.trynow.net
 DOMAIN,conf.config-security.com
 DOMAIN,connect.getflowbox.com
+DOMAIN,connect.nosto.com
 DOMAIN,consent.fmm.io
 DOMAIN,content.9gtb.com
 DOMAIN,content.any.run
@@ -838,7 +838,6 @@ DOMAIN,cpp-content.bhn.cards
 DOMAIN,craftassets.unraid.net
 DOMAIN,creativajs.altervista.org
 DOMAIN,creative.eizzih.com
-DOMAIN,creator-image.javhd.com
 DOMAIN,crl.microsoft.com
 DOMAIN,crl.versign.net
 DOMAIN,crl3.digicert.com
@@ -960,7 +959,6 @@ DOMAIN,dynamic-cdn.cms.ayoba.me
 DOMAIN,dz2cdn1.dzone.com
 DOMAIN,e.calibermind.com
 DOMAIN,e3.365dm.com
-DOMAIN,ea.tt.omtrdc.net
 DOMAIN,east-speedtest.frontiernetworks.ca
 DOMAIN,edge.api.brightcove.com
 DOMAIN,edge.cwtv-vod-ext.top.comcast.net
@@ -989,8 +987,6 @@ DOMAIN,eslint-react.xyz
 DOMAIN,eslint.org
 DOMAIN,eslint.style
 DOMAIN,esn1speedtest.turktelekom.com.tr
-DOMAIN,espn.hb.omtrdc.net
-DOMAIN,espndotcom.tt.omtrdc.net
 DOMAIN,eu-images.contentstack.com
 DOMAIN,eu.cdnbye.com
 DOMAIN,eu.hamreus.com
@@ -1049,7 +1045,6 @@ DOMAIN,files.writefreely.org
 DOMAIN,filestore.fortinet.com
 DOMAIN,finew.openspeed.org
 DOMAIN,finitytelecom.brsserver.com.br
-DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firstsearch.oclc.org
 DOMAIN,fl.speedtest.openinfra.com
 DOMAIN,fla-st01.provenet.com.br
@@ -1090,10 +1085,12 @@ DOMAIN,gannett-cdn.ex.co
 DOMAIN,gay1speedtest.turktelekom.com.tr
 DOMAIN,gd-speedtest.homeplus.net.tw
 DOMAIN,genesis-cdn.ff.com
+DOMAIN,geoip-js.com
 DOMAIN,geojson.io
 DOMAIN,geoserveis.icgc.cat
 DOMAIN,gfx-data.news-engineering.aws.wapo.pub
 DOMAIN,gh-speedtest.homeplus.net.tw
+DOMAIN,gigagpon.giganet.com.tr
 DOMAIN,gigenet.tstt.net.tt
 DOMAIN,gis.pinkbike.org
 DOMAIN,gisho.work
@@ -1293,17 +1290,13 @@ DOMAIN,images.web3.storage
 DOMAIN,images.wsjcommerce.net
 DOMAIN,images.wurstclient.net
 DOMAIN,images.youracclaim.com
-DOMAIN,images1.cmp.optimizely.com
 DOMAIN,images1.vinted.net
 DOMAIN,images1.welcomesoftware.com
 DOMAIN,images10.newegg.com
-DOMAIN,images2.cmp.optimizely.com
 DOMAIN,images2.giant-bicycles.com
 DOMAIN,images2.vudu.com
 DOMAIN,images2.welcomesoftware.com
-DOMAIN,images3.cmp.optimizely.com
 DOMAIN,images3.welcomesoftware.com
-DOMAIN,images4.cmp.optimizely.com
 DOMAIN,images4.welcomesoftware.com
 DOMAIN,images7.design-editor.com
 DOMAIN,images8.design-editor.com
@@ -1439,6 +1432,7 @@ DOMAIN,js.klarn.com
 DOMAIN,js.klarna.com
 DOMAIN,js.memberful.com
 DOMAIN,js.navattic.com
+DOMAIN,js.partnerstack.com
 DOMAIN,js.pngtree.com
 DOMAIN,js.prosopo.io
 DOMAIN,js.puter.com
@@ -1496,7 +1490,6 @@ DOMAIN,ldc01-speedtest.whipcord.com
 DOMAIN,ldhnooklaspeed1.jioconnect.com
 DOMAIN,ldnspeedtest.rackdog.com
 DOMAIN,learn-attachment.microsoft.com
-DOMAIN,learn.optimizely.com
 DOMAIN,lecontent.sololearn.com
 DOMAIN,legacy-us-images.foundryco.app
 DOMAIN,lf16-larkversion.larksuitecdn.com
@@ -1528,7 +1521,6 @@ DOMAIN,lg-vie.fdcservers.net
 DOMAIN,lg-war.fdcservers.net
 DOMAIN,lg.bcn1.es.everywan.com
 DOMAIN,lg.mia.plasmarack.com
-DOMAIN,lgelectronics.122.2o7.net
 DOMAIN,lhr.speedtest.rustbanned.net
 DOMAIN,librarian.comstar.ru
 DOMAIN,libraries.hund.io
@@ -1544,7 +1536,6 @@ DOMAIN,light.spicegems.org
 DOMAIN,lille3.d2m.c2d.liveservices.fr
 DOMAIN,link.storjshare.io
 DOMAIN,link.theplatform.com
-DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,linkstorage.linkfire.com
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
@@ -1767,13 +1758,13 @@ DOMAIN,ntp6.ntp-servers.net
 DOMAIN,ntp7.ntp-servers.net
 DOMAIN,nty-speed.kbro.com.tw
 DOMAIN,nuevotest.telecable.es
-DOMAIN,nvidia.tt.omtrdc.net
 DOMAIN,nvmbooklaspeed1.jioconnect.com
 DOMAIN,ny.st.spacecore.pro
 DOMAIN,ny00svp-speed11.svc.tds.net
 DOMAIN,ny1.ocean.host
 DOMAIN,ny2-speedtest.tier.net
 DOMAIN,ny3-speedtest.tier.net
+DOMAIN,nyc.speedtest.flavius.cloud
 DOMAIN,nyc01.screenshot.download
 DOMAIN,nyc1-speedtest.webnx.com
 DOMAIN,nycmetro-speedtest.reliablesite.net
@@ -1946,12 +1937,12 @@ DOMAIN,ooklaspeedtest.d-pcomm.com
 DOMAIN,ooklaspeedtest.wilcowireless.com
 DOMAIN,ooklatins.redeconexaonet.com
 DOMAIN,ooklay2.skynet360.com
+DOMAIN,ooo.0o0.ooo
 DOMAIN,open-vsx.org
 DOMAIN,open.cachefly.net
 DOMAIN,openreplay-new.deel.tools
 DOMAIN,openseauserdata.com
 DOMAIN,opensignal.cdnbye.com
-DOMAIN,optimizely.com
 DOMAIN,ord-cos1-ookla-1.99.network
 DOMAIN,organizer.bizzabo.com
 DOMAIN,orl-vm-pro-app-ookl-01.smartcitytelecom.com
@@ -2078,7 +2069,6 @@ DOMAIN,qoeookla-ncst-01.sys.comcast.net
 DOMAIN,qoeookla-rmnd-01.sys.comcast.net
 DOMAIN,qoeookla-seat-01.sys.comcast.net
 DOMAIN,qspt.technofiber.net
-DOMAIN,qualcomm.sc.omtrdc.net
 DOMAIN,quriobot.com
 DOMAIN,r2.1hanime.com
 DOMAIN,r2.dejavu.moe
@@ -2105,6 +2095,7 @@ DOMAIN,res.sooplive.com
 DOMAIN,res2.weblium.site
 DOMAIN,resizing.flixster.com
 DOMAIN,resource-accel.fs.com
+DOMAIN,resource.flomoapp.com
 DOMAIN,resource.fs.com
 DOMAIN,resource.tnlmediagene.com
 DOMAIN,resources.allstate.com
@@ -2153,6 +2144,7 @@ DOMAIN,s.gishan.cc
 DOMAIN,s.midishow.net
 DOMAIN,s.qnid.cc
 DOMAIN,s.slideme.org
+DOMAIN,s.w-x.co
 DOMAIN,s01.fix-speed.de
 DOMAIN,s02.fix-speed.de
 DOMAIN,s1.coincarp.com
@@ -2280,6 +2272,7 @@ DOMAIN,sl3-cdn.karousell.com
 DOMAIN,slgrooklaspeed1.jioconnect.com
 DOMAIN,sllgooklaspeed1.jioconnect.com
 DOMAIN,slrmpqfh-speedtest-01.telus.com
+DOMAIN,sm.pcmag.com
 DOMAIN,smtest.supermedia.pl
 DOMAIN,sn-s3-cdn.angry.im
 DOMAIN,snippet.growsumo.com
@@ -4637,8 +4630,6 @@ DOMAIN,staffdigital.com.br
 DOMAIN,staging-pubfeed.linkby.com
 DOMAIN,stajax.netcrawler.ca
 DOMAIN,stajax.rogers.com
-DOMAIN,standchartbank.sc.omtrdc.net
-DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,starlight.nebula.tv
 DOMAIN,start-page.buffer.com
 DOMAIN,static-00.iconduck.com
@@ -4722,6 +4713,7 @@ DOMAIN,static.goaffpro.com
 DOMAIN,static.gopro.com
 DOMAIN,static.helpjuice.com
 DOMAIN,static.hosting.com
+DOMAIN,static.hotjar.com
 DOMAIN,static.hubspot.com
 DOMAIN,static.hugedomains.com
 DOMAIN,static.ifunny.co
@@ -4733,7 +4725,6 @@ DOMAIN,static.iris.informa.com
 DOMAIN,static.isitetv.com
 DOMAIN,static.izanmei.icu
 DOMAIN,static.j51.net
-DOMAIN,static.javhd.com
 DOMAIN,static.jup.ag
 DOMAIN,static.k2s.cc
 DOMAIN,static.karousell.com
@@ -5193,6 +5184,7 @@ DOMAIN,typescript-eslint.io
 DOMAIN,typescript.visualstudio.com
 DOMAIN,typescriptlang.org
 DOMAIN,uc-speed.kbro.com.tw
+DOMAIN,udata.namespace.so
 DOMAIN,uhf.microsoft.com
 DOMAIN,ui.contentstack.com
 DOMAIN,ui.powerreviews.com
@@ -5304,7 +5296,6 @@ DOMAIN,videos2.edclub.com
 DOMAIN,vip.dytt-img.com
 DOMAIN,vitesse.cogeco.ca
 DOMAIN,vitesse3.alliancetelecom.ca
-DOMAIN,vmware.tt.omtrdc.net
 DOMAIN,vod-dash-uk-live.akamaized.net
 DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
 DOMAIN,vod-dash-ww-live.akamaized.net
@@ -5362,12 +5353,12 @@ DOMAIN,widget.rss.app
 DOMAIN,widget.usepylon.com
 DOMAIN,widget.user.com
 DOMAIN,widget.usersnap.com
-DOMAIN,widget.uservoice.com
 DOMAIN,widgets-red.media.weather.com
 DOMAIN,widgets.automizely.com
 DOMAIN,widgets.goaffpro.app
 DOMAIN,widgets.listenlive.co
 DOMAIN,widgets.media.weather.com
+DOMAIN,widgets.outbrain.com
 DOMAIN,widgets.tree-nation.com
 DOMAIN,widgets.turnto.com
 DOMAIN,widgets.zohosalesiq.com
@@ -13577,6 +13568,8 @@ DOMAIN-SUFFIX,bybit-global.com
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybitglobal.com
 DOMAIN-SUFFIX,bybt.com
 DOMAIN-SUFFIX,bycbe.com
@@ -14315,7 +14308,6 @@ DOMAIN-SUFFIX,cdn.optimizely.com
 DOMAIN-SUFFIX,cdn.phicloud.shop
 DOMAIN-SUFFIX,cdn.phihub.shop
 DOMAIN-SUFFIX,cdn.printfriendly.com
-DOMAIN-SUFFIX,cdn.pubnub.com
 DOMAIN-SUFFIX,cdn.registerdisney.go.com
 DOMAIN-SUFFIX,cdn.rollbar.com
 DOMAIN-SUFFIX,cdn.runcloud.io
@@ -15174,6 +15166,7 @@ DOMAIN-SUFFIX,claravenger.com
 DOMAIN-SUFFIX,clarify.io
 DOMAIN-SUFFIX,clarifyhk.com
 DOMAIN-SUFFIX,clarionproject.org
+DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,clarivate.com
 DOMAIN-SUFFIX,clarivate.com.cn
 DOMAIN-SUFFIX,clarks.com
@@ -16126,6 +16119,7 @@ DOMAIN-SUFFIX,crunchyroll.com
 DOMAIN-SUFFIX,crunchyrollcdn.com
 DOMAIN-SUFFIX,crustwebsites.net
 DOMAIN-SUFFIX,cruxpool.com
+DOMAIN-SUFFIX,crwdcntrl.net
 DOMAIN-SUFFIX,crwflags.com
 DOMAIN-SUFFIX,crwn-live-portfolio.herokuapp.com
 DOMAIN-SUFFIX,cryptline.net
@@ -19998,6 +19992,7 @@ DOMAIN-SUFFIX,events.backtrace.io
 DOMAIN-SUFFIX,events.eslite.com
 DOMAIN-SUFFIX,events.humanitix.com
 DOMAIN-SUFFIX,events.mapbox.com
+DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,eventsinfocus.org
 DOMAIN-SUFFIX,eventsmart.com
 DOMAIN-SUFFIX,eventtest.e21magicmedia.com.tw
@@ -20769,6 +20764,7 @@ DOMAIN-SUFFIX,feastforthepen.com
 DOMAIN-SUFFIX,feathersite.com
 DOMAIN-SUFFIX,featureassets.org
 DOMAIN-SUFFIX,featurecam.com
+DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,febapak.org
 DOMAIN-SUFFIX,febaradio.co.za
 DOMAIN-SUFFIX,febcanada.org
@@ -20904,6 +20900,7 @@ DOMAIN-SUFFIX,ff63.net
 DOMAIN-SUFFIX,ff656.net
 DOMAIN-SUFFIX,ff888.com
 DOMAIN-SUFFIX,ff97.azurewebsites.net
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
 DOMAIN-SUFFIX,ffcafe.org
 DOMAIN-SUFFIX,ffddff.com
 DOMAIN-SUFFIX,ffdy.cc
@@ -21303,11 +21300,13 @@ DOMAIN-SUFFIX,flowwow-images.com
 DOMAIN-SUFFIX,flowwow.com
 DOMAIN-SUFFIX,fls-fe.amazon.co.jp
 DOMAIN-SUFFIX,fls-na.amazon.com
+DOMAIN-SUFFIX,flsrv.net
 DOMAIN-SUFFIX,fltimes.com
 DOMAIN-SUFFIX,fluffychat.im
 DOMAIN-SUFFIX,fluidfxapp.com
 DOMAIN-SUFFIX,fluidpreview.com
 DOMAIN-SUFFIX,fluimec.com.br
+DOMAIN-SUFFIX,flurry.com
 DOMAIN-SUFFIX,flushingcn.com
 DOMAIN-SUFFIX,flutrackers.com
 DOMAIN-SUFFIX,flutter.dev
@@ -23556,6 +23555,7 @@ DOMAIN-SUFFIX,go-lagu.net
 DOMAIN-SUFFIX,go-lang.com
 DOMAIN-SUFFIX,go-lang.net
 DOMAIN-SUFFIX,go-lang.org
+DOMAIN-SUFFIX,go-mpulse.net
 DOMAIN-SUFFIX,go-to-zlibrary.se
 DOMAIN-SUFFIX,go.com
 DOMAIN-SUFFIX,go.dev
@@ -26033,6 +26033,7 @@ DOMAIN-SUFFIX,hsbcinnovationbanking.com
 DOMAIN-SUFFIX,hsbcnet.com
 DOMAIN-SUFFIX,hsbcprivatebank.com
 DOMAIN-SUFFIX,hsbrowserreports.com
+DOMAIN-SUFFIX,hscollectedforms.net
 DOMAIN-SUFFIX,hse24.at
 DOMAIN-SUFFIX,hse24.de
 DOMAIN-SUFFIX,hsex.icu
@@ -35194,6 +35195,7 @@ DOMAIN-SUFFIX,nptsibinbank.com
 DOMAIN-SUFFIX,nqma.net
 DOMAIN-SUFFIX,nqu.edu.tw
 DOMAIN-SUFFIX,nqvpn.com
+DOMAIN-SUFFIX,nr-data.net
 DOMAIN-SUFFIX,nr5ao.j5.biz.tm
 DOMAIN-SUFFIX,nradio.me
 DOMAIN-SUFFIX,nrdh99.buzz
@@ -35933,7 +35935,6 @@ DOMAIN-SUFFIX,open.com.hk
 DOMAIN-SUFFIX,open.firstory.me
 DOMAIN-SUFFIX,open.go.kr
 DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openaked.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn
@@ -39528,6 +39529,7 @@ DOMAIN-SUFFIX,rjgsp.buzz
 DOMAIN-SUFFIX,rjgsp1.buzz
 DOMAIN-SUFFIX,rjlyapps3.com
 DOMAIN-SUFFIX,rk.com
+DOMAIN-SUFFIX,rlcdn.com
 DOMAIN-SUFFIX,rlczdo.xyz
 DOMAIN-SUFFIX,rliya.com
 DOMAIN-SUFFIX,rlwlw.com
@@ -40381,6 +40383,7 @@ DOMAIN-SUFFIX,sbvtdhamma.wixsite.com
 DOMAIN-SUFFIX,sc-cdn.com
 DOMAIN-SUFFIX,sc-cdn.net
 DOMAIN-SUFFIX,sc-gw.com
+DOMAIN-SUFFIX,sc-static.net
 DOMAIN-SUFFIX,sc.com
 DOMAIN-SUFFIX,sc.mp
 DOMAIN-SUFFIX,sc.sh22.us
@@ -41691,6 +41694,7 @@ DOMAIN-SUFFIX,skilling.com
 DOMAIN-SUFFIX,skillscommons.org
 DOMAIN-SUFFIX,skillshare.com
 DOMAIN-SUFFIX,skiln.com.tw
+DOMAIN-SUFFIX,skimresources.com
 DOMAIN-SUFFIX,skimtube.com
 DOMAIN-SUFFIX,skin119.com.tw
 DOMAIN-SUFFIX,skincancerflorida.com
@@ -42697,6 +42701,7 @@ DOMAIN-SUFFIX,standwithhk.org
 DOMAIN-SUFFIX,standwithus.com
 DOMAIN-SUFFIX,stanford.box.com
 DOMAIN-SUFFIX,stansberryresearch.com
+DOMAIN-SUFFIX,stapecdn.com
 DOMAIN-SUFFIX,star-brasil.com
 DOMAIN-SUFFIX,star-conflict.com
 DOMAIN-SUFFIX,star-latam.com
@@ -44695,6 +44700,7 @@ DOMAIN-SUFFIX,tiomarkets.com
 DOMAIN-SUFFIX,tipas.com
 DOMAIN-SUFFIX,tipas.net
 DOMAIN-SUFFIX,tipasvpn.com
+DOMAIN-SUFFIX,tiqcdn.com
 DOMAIN-SUFFIX,tire-cadcam.com
 DOMAIN-SUFFIX,tiresplus.com
 DOMAIN-SUFFIX,tirto.id
@@ -46372,6 +46378,7 @@ DOMAIN-SUFFIX,usersdrive.com
 DOMAIN-SUFFIX,usersfiles.com
 DOMAIN-SUFFIX,usertesting.com
 DOMAIN-SUFFIX,usertrust.com
+DOMAIN-SUFFIX,uservoice.com
 DOMAIN-SUFFIX,usessh001.com
 DOMAIN-SUFFIX,usfk.mil
 DOMAIN-SUFFIX,usfuli.co
@@ -48923,6 +48930,7 @@ DOMAIN-SUFFIX,wsjradio.com
 DOMAIN-SUFFIX,wsjshop.com
 DOMAIN-SUFFIX,wsjwine.com
 DOMAIN-SUFFIX,wskg.org
+DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,wspaper.org
 DOMAIN-SUFFIX,wsvn.com
 DOMAIN-SUFFIX,wsws.org
