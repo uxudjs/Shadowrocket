@@ -1,5 +1,5 @@
-# Updated time: 2026-12-08
-# Total rules: 52110
+# Updated time: 2026-12-09
+# Total rules: 52113
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -1582,6 +1582,7 @@ DOMAIN,marfeelexperimentsexperienceengine.mrf.io
 DOMAIN,marketplace-web-assets.vinted.com
 DOMAIN,mars-speedtest.guzel.net.tr
 DOMAIN,marseille3.d2m.c2d.liveservices.fr
+DOMAIN,mci-rtr1.guwin.us
 DOMAIN,mct-speed.twmbroadband.com
 DOMAIN,media-cdn.rollcall.com
 DOMAIN,media-central.indianexpress.com
@@ -1896,6 +1897,7 @@ DOMAIN,ookla.pvu.as6453.net
 DOMAIN,ookla.pye.as6453.net
 DOMAIN,ookla.radishnetworks.net
 DOMAIN,ookla.rbn.gr
+DOMAIN,ookla.services.proxad.net
 DOMAIN,ookla.sh.com.tr
 DOMAIN,ookla.siditelecom-isp.com.br
 DOMAIN,ookla.slewes.ch
@@ -4598,6 +4600,7 @@ DOMAIN,st01.mynet.it
 DOMAIN,st02.fynncloud.net
 DOMAIN,st02.mtnsat.net
 DOMAIN,st02.mynet.it
+DOMAIN,st02.speedtest.techminds.ca
 DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
 DOMAIN,st06.mynet.it
