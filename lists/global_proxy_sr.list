@@ -1,5 +1,5 @@
-# Updated time: 2026-12-12
-# Total rules: 52143
+# Updated time: 2026-12-13
+# Total rules: 52147
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -3121,6 +3121,7 @@ DOMAIN,speedtest.chd.gispl.net
 DOMAIN,speedtest.chi.gigenet.com
 DOMAIN,speedtest.chi.sharktech.net
 DOMAIN,speedtest.chi1.nitelusa.net
+DOMAIN,speedtest.chicago.xiber.net
 DOMAIN,speedtest.chickasawphone.net
 DOMAIN,speedtest.chie.fdcservers.net
 DOMAIN,speedtest.chisholmbb.com
@@ -3527,6 +3528,7 @@ DOMAIN,speedtest.lon1.hivelocity.net
 DOMAIN,speedtest.longlines.com
 DOMAIN,speedtest.lorscheid-edv.de
 DOMAIN,speedtest.lrecok.net
+DOMAIN,speedtest.lsan.ca.ogital.ai
 DOMAIN,speedtest.lsvl.cooptel.ca
 DOMAIN,speedtest.lucas.company
 DOMAIN,speedtest.lumianetwork.it
@@ -4658,6 +4660,7 @@ DOMAIN,st34ata.netspeed.tr
 DOMAIN,st35.speedtest.techminds.ca
 DOMAIN,st36.speedtest.techminds.ca
 DOMAIN,st37.speedtest.techminds.ca
+DOMAIN,st38.speedtest.techminds.ca
 DOMAIN,staffdigital.com.br
 DOMAIN,staging-pubfeed.linkby.com
 DOMAIN,stajax.netcrawler.ca
@@ -5172,6 +5175,7 @@ DOMAIN,tiles2.planet.com
 DOMAIN,tiles3.planet.com
 DOMAIN,tileserver.b10s.net
 DOMAIN,time.akamai.com
+DOMAIN,time.smg.gov.mo
 DOMAIN,time.windows.com
 DOMAIN,tmas-ga-st.highlinefast.com
 DOMAIN,tn-speedtest.homeplus.net.tw
