@@ -1,5 +1,5 @@
-# Updated time: 2026-12-13
-# Total rules: 52147
+# Updated time: 2026-12-14
+# Total rules: 52149
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -2958,6 +2958,7 @@ DOMAIN,speedtest.3jglobal.com
 DOMAIN,speedtest.3s-labo.com
 DOMAIN,speedtest.3wave.net
 DOMAIN,speedtest.45networks.ca
+DOMAIN,speedtest.4all.it
 DOMAIN,speedtest.4isp.it
 DOMAIN,speedtest.4qh.de
 DOMAIN,speedtest.58243.as
@@ -38702,6 +38703,7 @@ DOMAIN-SUFFIX,qutebrowser.org
 DOMAIN-SUFFIX,quzhiyi.com
 DOMAIN-SUFFIX,qvgpkclrihxs.629659.xyz
 DOMAIN-SUFFIX,qwant.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwertasdfg.myftp.biz
 DOMAIN-SUFFIX,qwertyuiopzxcvbnm.icu
 DOMAIN-SUFFIX,qwq.moe

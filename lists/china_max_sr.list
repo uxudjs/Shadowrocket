@@ -1,4 +1,4 @@
-# Updated time: 2026-12-13
+# Updated time: 2026-12-14
 # Total rules: 52322
 # Thanks: whatshub.top
 
@@ -30585,7 +30585,6 @@ IP-CIDR,112.73.128.0/17
 IP-CIDR,112.73.128.0/17,no-resolve
 IP-CIDR,112.73.64.0/18
 IP-CIDR,112.73.64.0/18,no-resolve
-IP-CIDR,112.73.96.0/19
 IP-CIDR,112.74.0.0/15
 IP-CIDR,112.74.0.0/15,no-resolve
 IP-CIDR,112.74.0.0/16
@@ -35559,6 +35558,7 @@ IP-CIDR,163.244.246.0/24,no-resolve
 IP-CIDR,163.47.4.0/22
 IP-CIDR,163.47.4.0/22,no-resolve
 IP-CIDR,163.52.108.0/23,no-resolve
+IP-CIDR,163.52.246.0/23
 IP-CIDR,163.52.246.0/23,no-resolve
 IP-CIDR,163.52.28.0/23
 IP-CIDR,163.52.28.0/23,no-resolve
