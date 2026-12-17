@@ -1,5 +1,5 @@
-# Updated time: 2026-12-16
-# Total rules: 52149
+# Updated time: 2026-12-17
+# Total rules: 52154
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -3218,6 +3218,7 @@ DOMAIN,speedtest.dongfong.com.tw
 DOMAIN,speedtest.dreamnetgigafiber.com
 DOMAIN,speedtest.drei.at
 DOMAIN,speedtest.drie-host.nl
+DOMAIN,speedtest.dropmail.icu
 DOMAIN,speedtest.drw2.launtel.net.au
 DOMAIN,speedtest.dscw.fr
 DOMAIN,speedtest.dsgroupmedia.com
@@ -3589,6 +3590,7 @@ DOMAIN,speedtest.mismenet.net
 DOMAIN,speedtest.mixam.com.br
 DOMAIN,speedtest.mnetplus.in
 DOMAIN,speedtest.mobtelecom.com.br
+DOMAIN,speedtest.moklav.co.jp
 DOMAIN,speedtest.mornington.ca
 DOMAIN,speedtest.moscow.gldn.net
 DOMAIN,speedtest.mosline.ru
@@ -8622,6 +8624,7 @@ DOMAIN-SUFFIX,alexanderstreet.com
 DOMAIN-SUFFIX,alexi.hu
 DOMAIN-SUFFIX,alfa.cash
 DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alforattv.net
 DOMAIN-SUFFIX,alfra.ch
 DOMAIN-SUFFIX,alfredapp.com
@@ -44691,6 +44694,7 @@ DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timetoast.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,timhague.tv
@@ -45699,6 +45703,7 @@ DOMAIN-SUFFIX,twaud.io
 DOMAIN-SUFFIX,twavking.com
 DOMAIN-SUFFIX,twbbs.org
 DOMAIN-SUFFIX,twblogger.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,twdvd.com
 DOMAIN-SUFFIX,tweakadmin.com
