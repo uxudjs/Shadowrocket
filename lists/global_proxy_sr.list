@@ -1,5 +1,5 @@
-# Updated time: 2026-12-17
-# Total rules: 52154
+# Updated time: 2026-12-18
+# Total rules: 52158
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -1899,6 +1899,7 @@ DOMAIN,ookla.pvu.as6453.net
 DOMAIN,ookla.pye.as6453.net
 DOMAIN,ookla.radishnetworks.net
 DOMAIN,ookla.rbn.gr
+DOMAIN,ookla.scaleblade.com
 DOMAIN,ookla.services.proxad.net
 DOMAIN,ookla.sh.com.tr
 DOMAIN,ookla.siditelecom-isp.com.br
@@ -2627,6 +2628,7 @@ DOMAIN,speedminas.wifiguay.es
 DOMAIN,speedmum.n-tel.in
 DOMAIN,speednet-atn.brsserver.com.br
 DOMAIN,speednet.brsserver.com.br
+DOMAIN,speednetbc.brsserver.com.br
 DOMAIN,speednld.phoenixnap.com
 DOMAIN,speedperf.axione.fr
 DOMAIN,speedpilas.liberatel.es
@@ -3826,6 +3828,7 @@ DOMAIN,speedtest.sea1.hivelocity.net
 DOMAIN,speedtest.sea1.nitelusa.net
 DOMAIN,speedtest.seaside.ns.ca
 DOMAIN,speedtest.securenetfiber.com
+DOMAIN,speedtest.securing365.com
 DOMAIN,speedtest.sentco.net
 DOMAIN,speedtest.sercomm.com
 DOMAIN,speedtest.server.battern.eu
@@ -32901,6 +32904,7 @@ DOMAIN-SUFFIX,mobilepornmovies.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,mobilevrxxx.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,mobilius.top
 DOMAIN-SUFFIX,mobizone.com.pk
 DOMAIN-SUFFIX,mobmyanmar.com
