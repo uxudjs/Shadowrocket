@@ -79,6 +79,7 @@ Shadowrocket 配置、规则集与模块合集，提供出国、回国、去广�
 - Dola 自维护规则位于 `actions/ai_rule.py` 顶部的 `DOLA_RULES`；生成的 `lists/AI.list` 优先列出 Dola，再聚合两个上游来源
 - AI 规则更新时间沿用 `# Updated time: YYYY-MM-DD` 格式（UTC 日期），订阅地址保持不变
 - 并发锁确保同一时间只有一个更新任务运行；重复触发可安全合并等待
+- 发布前校验四份列表、文件头与三种语言的计数。任何空列表、计数不符或单份减少至少 20% 都将停止整批发布。确认上游有意缩减后，在 Actions 的 Update all rules 中选择 main 手动运行，在 `approved_counts` 填入日志中的清单名和准确数量（如 `AI=85`）。多项用逗号隔开。空列表或计数不符不能放行。
 - README 中的计数文本与规则脚本存在固定匹配关系，请勿随意修改计数标签
 
 > 说明：本仓库不额外提供 DNS 泄漏优化，实际 DNS 行为取决于 Shadowrocket、系统及网络环境。模块可能依赖第三方脚本，使用前请自行评估兼容性与风险。
@@ -161,6 +162,7 @@ Shadowrocket 配置、規則集與模組合集，提供出國、回國、去廣�
 - Dola 自行維護的規則位於 `actions/ai_rule.py` 頂部的 `DOLA_RULES`；產生的 `lists/AI.list` 優先列出 Dola，再聚合兩個上游來源
 - AI 規則更新時間沿用 `# Updated time: YYYY-MM-DD` 格式（UTC 日期），訂閱網址保持不變
 - 並行鎖確保同一時間只有一個更新任務執行；重複觸發可安全合併等待
+- 發布前核對四份清單、檔頭與三種語言的計數。空清單、計數不符或任一清單減少至少 20% 都會停止整批發布。確認上游有意縮減後，在 Actions 的 Update all rules 選擇 main 手動執行，在 `approved_counts` 填入紀錄中的清單名和確切數量（例如 `AI=85`）。多項用逗號分隔。空清單或計數不符無法放行。
 - README 中的計數文字與規則腳本存在固定匹配關係，請勿隨意修改計數標籤
 
 > 說明：本倉庫不額外提供 DNS 洩漏最佳化，實際 DNS 行為取決於 Shadowrocket、系統及網路環境。模組可能依賴第三方腳本，使用前請自行評估相容性與風險。
@@ -243,6 +245,7 @@ A collection of Shadowrocket configurations, rule sets, and modules for overseas
 - Maintain Dola rules in `DOLA_RULES` at the top of `actions/ai_rule.py`; the generated `lists/AI.list` lists Dola first, followed by rules from the two upstream sources
 - AI update dates use the existing `# Updated time: YYYY-MM-DD` format (UTC date), and the subscription URL stays the same
 - A concurrency lock allows only one update job to run at a time; duplicate triggers can safely coalesce
+- Before publishing, all four lists must be nonempty and match both their headers and the three README counts. A drop of 20% or more in any list blocks the release. After reviewing an intentional reduction, run Update all rules manually on main and enter the exact logged counts in `approved_counts` (e.g. `AI=85`, comma-separated for multiple lists). Empty lists and mismatches cannot be approved.
 - README count labels are fixed matching keys used by the rule scripts; do not rename them casually
 
 > Note: This repository does not provide additional DNS leak optimization. Actual DNS behavior depends on Shadowrocket, the operating system, and the network environment. Some modules depend on third-party scripts; review compatibility and risks before use.

@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 19 * * *"
   workflow_dispatch:
+    inputs:
+      approved_counts:
+        description: "Optional reviewed reductions, e.g. AI=85,FuckAd=180000"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -14,19 +19,23 @@ concurrency:
 
 jobs:
   update-rules:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 90
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.11"
+
+      - name: Test publication safeguards
+        run: python -m unittest discover -s actions -p 'test_rule_counts.py'
 
       - name: Update all rule sets
         shell: bash
@@ -38,6 +47,8 @@ jobs:
           python actions/global_proxy_rule.py
 
       - name: Commit and push changes
+        env:
+          APPROVED_COUNTS: ${{ inputs.approved_counts }}
         shell: bash
         run: |
           set -euo pipefail
@@ -67,6 +78,9 @@ jobs:
               git rebase --abort || true
               exit 1
             fi
+
+            # Recheck after each rebase against the latest main, before any push.
+            python actions/check_rule_counts.py
 
             if git push origin HEAD:main; then
               exit 0
