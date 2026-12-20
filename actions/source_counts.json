@@ -1,0 +1,46 @@
+{
+  "AI": {
+    "https://ddgksf2013.top/filter/Ai.yaml": 101,
+    "https://raw.githubusercontent.com/ddgksf2013/Filter/refs/heads/master/AppleIntelligence.list": 11
+  },
+  "ChinaMax": {
+    "https://yfamilys.com/rule/ASN-CN.list": 5231,
+    "https://yfamilys.com/rule/Alibaba.list": 1625,
+    "https://yfamilys.com/rule/Apple.list": 1947,
+    "https://yfamilys.com/rule/BiliBili.list": 125,
+    "https://yfamilys.com/rule/ByteDance.list": 21,
+    "https://yfamilys.com/rule/China.list": 10362,
+    "https://yfamilys.com/rule/ChinaIPs.list": 21114,
+    "https://yfamilys.com/rule/ChinaIPsBGP.list": 3916,
+    "https://yfamilys.com/rule/ChinaMaxNoMedia.list": 12680,
+    "https://yfamilys.com/rule/ChinaMedia.list": 359,
+    "https://yfamilys.com/rule/ChinaNoMedia.list": 57,
+    "https://yfamilys.com/rule/DouYin.list": 90,
+    "https://yfamilys.com/rule/IPs-CN.list": 10865,
+    "https://yfamilys.com/rule/JingDong.list": 277,
+    "https://yfamilys.com/rule/MeiTuan.list": 19,
+    "https://yfamilys.com/rule/NetEase.list": 190,
+    "https://yfamilys.com/rule/NetEaseMusic.list": 52,
+    "https://yfamilys.com/rule/QQ.list": 6,
+    "https://yfamilys.com/rule/QQMusic.list": 6,
+    "https://yfamilys.com/rule/Tencent.list": 2781,
+    "https://yfamilys.com/rule/TencentVideo.list": 2,
+    "https://yfamilys.com/rule/WeChat.list": 21,
+    "https://yfamilys.com/rule/XiaoHongShu.list": 12,
+    "https://yfamilys.com/rule/Youku.list": 62,
+    "https://yfamilys.com/rule/iQIYI.list": 81
+  },
+  "FuckAd": {
+    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 228994,
+    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 103587
+  },
+  "GlobalProxy": {
+    "https://yfamilys.com/rule/GitHub.list": 74,
+    "https://yfamilys.com/rule/Global.list": 47526,
+    "https://yfamilys.com/rule/GlobalMedia.list": 1670,
+    "https://yfamilys.com/rule/Proxy.list": 134,
+    "https://yfamilys.com/rule/ProxyMedia.list": 305,
+    "https://yfamilys.com/rule/Speedtest.list": 3588,
+    "https://yfamilys.com/rule/Telegram.list": 62
+  }
+}

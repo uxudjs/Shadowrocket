@@ -1,11 +1,12 @@
 import unittest
 
 from check_rule_counts import LISTS, count_rules, parse_approvals, verify
-from fuck_ad_rule import DNS_EXCLUSIONS, merge_and_deduplicate_rules
+from fuck_ad_rule import DNS_EXCLUSIONS, keep_rule
 
 
 def sample(n):
-    return f"# Total rules: {n}\n\n# section\n" + "DOMAIN,example.invalid\n" * n
+    return f"# Total rules: {n}\n\n# section\n" + "".join(
+        f"DOMAIN,{i}.example.invalid\n" for i in range(n))
 
 
 def readme(label, n):
@@ -23,13 +24,13 @@ class RuleUpdateTest(unittest.TestCase):
             [f"DOMAIN-SUFFIX,{host}" for host in DNS_EXCLUSIONS],
             [f"domain, {host.upper()}.,REJECT" for host in DNS_EXCLUSIONS],
         ]
-        self.assertEqual(merge_and_deduplicate_rules(sources), [])
+        self.assertFalse(any(keep_rule(rule) for source in sources for rule in source))
 
     def test_dns_exclusions_are_exact_and_domain_only(self):
         keep = ["DOMAIN,ad.dns.jd.com", "DOMAIN-SUFFIX,notdns.jd.com",
                 "DOMAIN-SUFFIX,dns.jd.com.example", "DOMAIN-KEYWORD,dns.jd.com",
                 "DOMAIN-SUFFIX,dns.ximalaya.com", "DOMAIN-SUFFIX,ad.weibo.cn"]
-        self.assertEqual(merge_and_deduplicate_rules([keep, keep]), sorted(keep))
+        self.assertTrue(all(keep_rule(rule) for rule in keep))
 
     def test_wechat_dns_exclusions(self):
         sources = [
@@ -38,7 +39,7 @@ class RuleUpdateTest(unittest.TestCase):
             ["DOMAIN-SUFFIX,dns.weixin.qq.com", "DOMAIN-SUFFIX,dns.weixin.qq.com.cn",
              "DOMAIN, DNS.WeiXin.QQ.Com.,REJECT", "DOMAIN-SUFFIX,as.weixin.qq.com"],
         ]
-        self.assertEqual(merge_and_deduplicate_rules(sources), [
+        self.assertEqual(sorted(rule for source in sources for rule in source if keep_rule(rule)), [
             "DOMAIN,other.dns.weixin.qq.com",
             "DOMAIN-SUFFIX,ad.weixin.qq.com",
             "DOMAIN-SUFFIX,as.weixin.qq.com",

@@ -1,12 +1,15 @@
 name: Update all rules
 
 on:
+  push:
+    branches: [main]
+    paths: ['actions/*.py']
   schedule:
     - cron: "0 19 * * *"
   workflow_dispatch:
     inputs:
       approved_counts:
-        description: "Optional reviewed reductions, e.g. AI=85,FuckAd=180000"
+        description: "Optional reviewed reductions, e.g. AI=85,ChinaMax/Alibaba.list=1200"
         required: false
         type: string
 
@@ -19,7 +22,9 @@ concurrency:
 
 jobs:
   update-rules:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'push' || contains(github.event.head_commit.message, '[update-rules]'))
     runs-on: ubuntu-latest
     timeout-minutes: 90
 
@@ -35,16 +40,12 @@ jobs:
           python-version: "3.11"
 
       - name: Test publication safeguards
-        run: python -m unittest discover -s actions -p 'test_rule_counts.py'
+        run: python -m unittest discover -s actions -p 'test_*.py'
 
       - name: Update all rule sets
-        shell: bash
-        run: |
-          set -euo pipefail
-          python actions/ai_rule.py
-          python actions/fuck_ad_rule.py
-          python actions/china_max_rule.py
-          python actions/global_proxy_rule.py
+        env:
+          APPROVED_COUNTS: ${{ inputs.approved_counts }}
+        run: python actions/update_rules.py
 
       - name: Commit and push changes
         env:
@@ -61,6 +62,7 @@ jobs:
             lists/fuck_ad_sr.list \
             lists/china_max_sr.list \
             lists/global_proxy_sr.list \
+            actions/source_counts.json \
             README.md
 
           if git diff --staged --quiet; then

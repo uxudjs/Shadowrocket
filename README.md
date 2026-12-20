@@ -80,12 +80,14 @@ Shadowrocket 配置、规则集与模块合集，提供出国、回国、去广�
 ### 自动更新
 
 - 统一规则工作流每天 **19:00 UTC** 运行，也支持在 Actions 页面手动触发
-- 工作流会依次运行四个规则脚本，拉取上游规则，过滤无效行，合并去重并排序
+- 推送到 `main` 时，只有同时修改 `actions/*.py` 并在提交消息中包含 `[update-rules]` 才会执行更新。自动生成的列表不会触发下一轮。
+- 先逐一校验来源，再合并去重。传输不完整、规则格式错误、声明数量不符或过滤后没有有效规则时，整批停止。
 - 四类规则与 README 计数在同一任务中更新，并通过一次提交统一推送
 - Dola 自维护规则位于 `actions/ai_rule.py` 顶部的 `DOLA_RULES`；生成的 `lists/AI.list` 优先列出 Dola，再聚合两个上游来源
 - AI 规则更新时间沿用 `# Updated time: YYYY-MM-DD` 格式（UTC 日期），订阅地址保持不变
 - 并发锁确保同一时间只有一个更新任务运行；重复触发可安全合并等待
-- 发布前校验四份列表、文件头与三种语言的计数。任何空列表、计数不符或单份减少至少 20% 都将停止整批发布。确认上游有意缩减后，在 Actions 的 Update all rules 中选择 main 手动运行，在 `approved_counts` 填入日志中的清单名和准确数量（如 `AI=85`）。多项用逗号隔开。空列表或计数不符不能放行。
+- `actions/source_counts.json` 记录各来源过滤后、跨来源去重前的独立规则数。单个来源至少减少 2 条且降幅达到 10%，或合并列表降幅达到 20%，将暂停发布。发布前重新对照最新 `main`，并核对文件头及三种语言的 README 数量。
+- 确认是正常缩减后，在 Actions → Update all rules 选择 `main` 手动运行，按日志填写 `approved_counts`（如 `ChinaMax/Alibaba.list=1200,AI=85`）。来源和合并列表分别核准，仅限准确数量，不能跳过内容检查。
 - README 中的计数文本与规则脚本存在固定匹配关系，请勿随意修改计数标签
 
 > 说明：本仓库不额外提供 DNS 泄漏优化，实际 DNS 行为取决于 Shadowrocket、系统及网络环境。模块可能依赖第三方脚本，使用前请自行评估兼容性与风险。
@@ -169,12 +171,14 @@ Shadowrocket 配置、規則集與模組合集，提供出國、回國、去廣�
 ### 自動更新
 
 - 統一規則工作流程每天 **19:00 UTC** 執行，也支援在 Actions 頁面手動觸發
-- 工作流程會依序執行四個規則腳本，拉取上游規則，過濾無效行，合併去重並排序
+- 推送至 `main` 時，只有同時修改 `actions/*.py` 並在提交訊息中加入 `[update-rules]` 才會執行更新。自動產生的清單不會觸發下一輪。
+- 先逐一檢查來源，再合併去重。傳輸不完整、規則格式錯誤、宣告數量不符或過濾後沒有有效規則時，整批停止。
 - 四類規則與 README 計數會在同一任務中更新，並透過一次提交統一推送
 - Dola 自行維護的規則位於 `actions/ai_rule.py` 頂部的 `DOLA_RULES`；產生的 `lists/AI.list` 優先列出 Dola，再聚合兩個上游來源
 - AI 規則更新時間沿用 `# Updated time: YYYY-MM-DD` 格式（UTC 日期），訂閱網址保持不變
 - 並行鎖確保同一時間只有一個更新任務執行；重複觸發可安全合併等待
-- 發布前核對四份清單、檔頭與三種語言的計數。空清單、計數不符或任一清單減少至少 20% 都會停止整批發布。確認上游有意縮減後，在 Actions 的 Update all rules 選擇 main 手動執行，在 `approved_counts` 填入紀錄中的清單名和確切數量（例如 `AI=85`）。多項用逗號分隔。空清單或計數不符無法放行。
+- `actions/source_counts.json` 記錄各來源過濾後、跨來源去重前的相異規則數。單一來源至少減少 2 條且降幅達 10%，或合併清單降幅達 20%，就會暫停發布。發布前重新比對最新的 `main`，並核對檔頭與三種語言的 README 數量。
+- 確認是正常縮減後，在 Actions → Update all rules 選擇 `main` 手動執行，依紀錄填寫 `approved_counts`（例如 `ChinaMax/Alibaba.list=1200,AI=85`）。來源與合併清單分別核准，僅限確切數量，無法略過內容檢查。
 - README 中的計數文字與規則腳本存在固定匹配關係，請勿隨意修改計數標籤
 
 > 說明：本倉庫不額外提供 DNS 洩漏最佳化，實際 DNS 行為取決於 Shadowrocket、系統及網路環境。模組可能依賴第三方腳本，使用前請自行評估相容性與風險。
@@ -258,12 +262,14 @@ For `Go_Home`, choose a node that can reach your home network. It proxies `192.1
 ### Automatic Updates
 
 - One unified rule workflow runs every day at **19:00 UTC** and can also be triggered manually from the Actions page
-- It runs the four rule scripts sequentially to download, filter, deduplicate, and sort upstream rules
+- To request an update on a push to `main`, change a file matching `actions/*.py` and include `[update-rules]` in the commit message. Generated lists cannot trigger another update.
+- Each source is validated before merging. Partial transfers, malformed rules, incorrect declared counts or zero usable rules after filtering stop the entire batch.
 - All four rule sets and README counts are updated in one job and pushed in a single commit
 - Maintain Dola rules in `DOLA_RULES` at the top of `actions/ai_rule.py`; the generated `lists/AI.list` lists Dola first, followed by rules from the two upstream sources
 - AI update dates use the existing `# Updated time: YYYY-MM-DD` format (UTC date), and the subscription URL stays the same
 - A concurrency lock allows only one update job to run at a time; duplicate triggers can safely coalesce
-- Before publishing, all four lists must be nonempty and match both their headers and the three README counts. A drop of 20% or more in any list blocks the release. After reviewing an intentional reduction, run Update all rules manually on main and enter the exact logged counts in `approved_counts` (e.g. `AI=85`, comma-separated for multiple lists). Empty lists and mismatches cannot be approved.
+- `actions/source_counts.json` tracks unique rules per source after filtering and before cross-source deduplication. A source losing at least 2 rules and 10%, or a merged list losing at least 20%, pauses publication. The workflow rechecks against the latest `main`, the list headers and all three README counts before pushing.
+- For intentional reductions, run Actions → Update all rules on `main` with the exact logged `approved_counts` (e.g. `ChinaMax/Alibaba.list=1200,AI=85`). Source and list approvals are independent. Neither can bypass content checks.
 - README count labels are fixed matching keys used by the rule scripts; do not rename them casually
 
 > Note: This repository does not provide additional DNS leak optimization. Actual DNS behavior depends on Shadowrocket, the operating system, and the network environment. Some modules depend on third-party scripts; review compatibility and risks before use.

@@ -1,23 +1,33 @@
-"""Check the four generated lists as a single release before updating main."""
+"""Check the generated release against main again after every rebase."""
+import json
 import os
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-# README label, output file, generator containing the source definitions.
-LISTS = (
-    ("AI", "lists/AI.list", "actions/ai_rule.py"),
-    ("FuckAd", "lists/fuck_ad_sr.list", "actions/fuck_ad_rule.py"),
-    ("ChinaMax", "lists/china_max_sr.list", "actions/china_max_rule.py"),
-    ("GlobalProxy", "lists/global_proxy_sr.list", "actions/global_proxy_rule.py"),
-)
+import ai_rule
+import china_max_rule
+import fuck_ad_rule
+import global_proxy_rule
+from rule_sources import normalize_rule_line
+
+GENERATORS = {
+    "AI": ai_rule,
+    "FuckAd": fuck_ad_rule,
+    "ChinaMax": china_max_rule,
+    "GlobalProxy": global_proxy_rule,
+}
+LISTS = tuple((label, module.OUTPUT_FILES[0], f"actions/{module.__name__}.py")
+              for label, module in GENERATORS.items())
+COUNTS = Path("actions/source_counts.json")
+SUFFIXES = ("合并规则总数：", "合併規則總數：", " merged rule count: ")
 
 
-def count_rules(content):
+def count_rules(content, *, ai=False):
     header = None
-    count = 0
-    for line in content.splitlines():
+    seen = set()
+    for number, line in enumerate(content.splitlines(), 1):
         line = line.strip()
         if line.startswith("# Total rules:"):
             match = re.fullmatch(r"# Total rules: ([0-9]+)", line)
@@ -25,14 +35,38 @@ def count_rules(content):
                 raise ValueError("malformed or repeated count header")
             header = int(match[1])
         if line and not line.startswith("#"):
-            if "," not in line:
-                raise ValueError("unexpected non-rule line")
-            count += 1
-    if not count:
+            try:
+                rule = normalize_rule_line(line, ai=ai)
+            except ValueError as exc:
+                raise ValueError(f"line {number}: {exc}") from exc
+            if rule in seen:
+                raise ValueError(f"line {number}: duplicate rule")
+            seen.add(rule)
+    if not seen:
         raise ValueError("empty rule list")
-    if header != count:
-        raise ValueError(f"header says {header}, counted {count}")
-    return count
+    if header != len(seen):
+        raise ValueError(f"header says {header}, counted {len(seen)}")
+    return len(seen)
+
+
+def source_key(label, url):
+    return f"{label}/{url.rsplit('/', 1)[1]}"
+
+
+def load_counts(content):
+    data = json.loads(content)
+    if not isinstance(data, dict) or data.keys() != GENERATORS.keys():
+        raise ValueError("incomplete source count manifest")
+    for label, module in GENERATORS.items():
+        counts = data[label]
+        urls = module.RULE_URLS
+        if (not isinstance(counts, dict) or not urls or counts.keys() != set(urls)
+                or len({source_key(label, url) for url in urls}) != len(urls)):
+            raise ValueError(f"{label}: missing, unexpected or ambiguous sources")
+        for url, count in counts.items():
+            if type(count) is not int or count < 1:
+                raise ValueError(f"{label}: invalid source count for {url}")
+    return data
 
 
 def parse_approvals(raw, event):
@@ -40,20 +74,42 @@ def parse_approvals(raw, event):
         return {}
     if event != "workflow_dispatch":
         raise ValueError("only a manual run may approve a reduction")
+    keys = set(GENERATORS) | {source_key(label, url) for label, module in GENERATORS.items()
+                              for url in module.RULE_URLS}
     approved = {}
     for entry in raw.split(","):
-        label, _, value = entry.strip().partition("=")
-        if (label not in {item[0] for item in LISTS} or label in approved
-                or not re.fullmatch(r"[1-9][0-9]{0,8}", value)):
-            raise ValueError("use distinct list names and counts, e.g. AI=85,FuckAd=180000")
-        approved[label] = int(value)
+        key, _, value = entry.strip().partition("=")
+        if key not in keys or key in approved or not re.fullmatch(r"[1-9][0-9]{0,8}", value):
+            raise ValueError("use distinct names and counts, e.g. AI=85,ChinaMax/Alibaba.list=1200")
+        approved[key] = int(value)
     return approved
 
 
+def approvals():
+    return parse_approvals(os.getenv("APPROVED_COUNTS", ""), os.getenv("GITHUB_EVENT_NAME"))
+
+
+def verify_sources(label, previous, candidate, approved):
+    if candidate.keys() != previous.keys() or not candidate:
+        raise ValueError(f"{label}: source set changed")
+    for url, before in previous.items():
+        key = source_key(label, url)
+        after = candidate[url]
+        if type(after) is not int or after < 1:
+            raise ValueError(f"{label}: empty or invalid source {url}")
+        if key in approved and approved[key] != after:
+            raise ValueError(f"{key}: reviewed count differs from current count {after}")
+        # Use distinct usable rules, not the marginal contribution to the union.
+        # A single edit on a small feed (some have only two rules) is normal.
+        if before - after >= 2 and after * 100 <= before * 90 and key not in approved:
+            raise ValueError(f"{url}: {before} -> {after} (source drop >= 10%). "
+                             f"Check for truncation before approving {key}={after} in a manual run")
+
+
 def verify(label, previous, candidate, readme, approved):
-    before = count_rules(previous)
-    after = count_rules(candidate)
-    for suffix in ("合并规则总数：", "合併規則總數：", " merged rule count: "):
+    before = count_rules(previous, ai=label == "AI")
+    after = count_rules(candidate, ai=label == "AI")
+    for suffix in SUFFIXES:
         prefix = f"{label}{suffix}**"
         if readme.count(prefix) != 1 or f"{prefix}{after}**" not in readme:
             raise ValueError(f"README does not match {after} generated rules")
@@ -71,18 +127,20 @@ def git(*args):
 
 def main():
     try:
-        approved = parse_approvals(os.getenv("APPROVED_COUNTS", ""), os.getenv("GITHUB_EVENT_NAME"))
+        approved = approvals()
         readme = Path("README.md").read_text(encoding="utf-8")
-    except (ValueError, OSError) as exc:
+        prior = load_counts(git("show", f"origin/main:{COUNTS}"))
+        current = load_counts(COUNTS.read_text(encoding="utf-8"))
+    except (ValueError, OSError, subprocess.CalledProcessError) as exc:
         sys.exit(f"Rule update stopped: {exc}")
     failed = False
     for label, path, generator in LISTS:
         try:
+            verify_sources(label, prior[label], current[label], approved)
             old = git("show", f"origin/main:{path}")
             new = Path(path).read_text(encoding="utf-8")
             before, after = verify(label, old, new, readme, approved)
-            modified = git("log", "-1", "--format=%cs", "--", generator).strip()
-            print(f"{label}: {before} -> {after}. Sources in {generator} (changed {modified})")
+            print(f"{label}: {before} -> {after}, {len(current[label])} sources checked")
         except (ValueError, OSError, subprocess.CalledProcessError) as exc:
             print(f"::error file={generator}::{path} failed validation: {exc}", file=sys.stderr)
             failed = True
