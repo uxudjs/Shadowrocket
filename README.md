@@ -16,7 +16,7 @@ Shadowrocket 配置、规则集与模块合集，提供出国、回国、去广�
 
 ### 主要功能
 
-- 🚀 **双场景配置** - 提供出国代理与回国访问两套配置，可按使用场景直接导入
+- 🚀 **四套配置** - 按需选择默认代理、按名单代理、回国影音或家庭内网访问。
 - 🛡️ **去广告规则** - 聚合多个上游规则源，自动过滤、去重并排序
 - 🇨🇳 **中国直连规则** - 聚合常用中国大陆服务、媒体、IP 与 ASN 规则
 - 🌍 **全球代理规则** - 覆盖 GitHub、Telegram、流媒体及其他常用境外服务
@@ -30,7 +30,13 @@ Shadowrocket 配置、规则集与模块合集，提供出国、回国、去广�
 | 使用场景 | 说明 | 配置链接 |
 |:---:|---|:---:|
 | **出国规则** | 中国大陆服务直连，其余流量按规则代理 | [Across_GFW.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW.conf) |
+| **按名单代理** | 中国大陆服务直连，全球代理名单走代理，未匹配流量直连 | [Across_GFW_Global.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW_Global.conf) |
 | **回国规则** | 中国大陆媒体服务走代理，其余流量默认直连 | [Back_CN.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Back_CN.conf) |
+| **家庭内网** | 通过代理访问家庭内网，其余流量直连 | [Go_Home.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Go_Home.conf) |
+
+两份 Across 配置的 AI 规则使用 `RES`。请先配置同名节点或策略组，或替换为已有策略。公开版默认关闭 MITM，不含证书和密码。
+
+请为 `Go_Home` 选择能访问家庭内网的节点。`192.168.0.0/16` 和 `home.arpa`、`lan`、`intranet` 域名走代理。若与本地网段重叠，请先调整路由。
 
 ### 规则订阅
 
@@ -99,7 +105,7 @@ Shadowrocket 配置、規則集與模組合集，提供出國、回國、去廣�
 
 ### 主要功能
 
-- 🚀 **雙場景配置** - 提供出國代理與回國存取兩套配置，可按使用情境直接匯入
+- 🚀 **四套設定** - 可選擇預設代理、按清單代理、回國影音或家庭內網存取。
 - 🛡️ **去廣告規則** - 聚合多個上游規則來源，自動過濾、去重並排序
 - 🇨🇳 **中國直連規則** - 聚合常用中國大陸服務、媒體、IP 與 ASN 規則
 - 🌍 **全球代理規則** - 涵蓋 GitHub、Telegram、串流媒體及其他常用境外服務
@@ -113,7 +119,13 @@ Shadowrocket 配置、規則集與模組合集，提供出國、回國、去廣�
 | 使用情境 | 說明 | 配置連結 |
 |:---:|---|:---:|
 | **出國規則** | 中國大陸服務直連，其餘流量按規則代理 | [Across_GFW.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW.conf) |
+| **按清單代理** | 中國大陸服務直連，全球代理清單走代理，未命中時直連 | [Across_GFW_Global.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW_Global.conf) |
 | **回國規則** | 中國大陸媒體服務走代理，其餘流量預設直連 | [Back_CN.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Back_CN.conf) |
+| **家庭內網** | 透過代理存取家庭內網，其餘流量直連 | [Go_Home.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Go_Home.conf) |
+
+兩份 Across 設定的 AI 規則使用 `RES`。請先設定同名節點或策略群組，或替換成現有策略。公開版預設關閉 MITM，不含憑證和密碼。
+
+請為 `Go_Home` 選擇能存取家庭內網的節點。`192.168.0.0/16` 和 `home.arpa`、`lan`、`intranet` 網域走代理。若與本地網段重疊，請先調整路由。
 
 ### 規則訂閱
 
@@ -182,7 +194,7 @@ A collection of Shadowrocket configurations, rule sets, and modules for overseas
 
 ### Features
 
-- 🚀 **Two routing scenarios** - Ready-to-import configurations for overseas and return-to-China use
+- 🚀 **Four profiles** - Choose a default proxy, selective proxying, mainland media access, or home network access.
 - 🛡️ **Ad-blocking rules** - Aggregates multiple upstream sources, then filters, deduplicates, and sorts them
 - 🇨🇳 **China direct rules** - Covers popular mainland China services, media, IP ranges, and ASNs
 - 🌍 **Global proxy rules** - Covers GitHub, Telegram, streaming media, and other commonly used global services
@@ -196,7 +208,13 @@ A collection of Shadowrocket configurations, rule sets, and modules for overseas
 | Scenario | Description | Configuration |
 |:---:|---|:---:|
 | **Overseas access** | Connects mainland China services directly and proxies other traffic by rule | [Across_GFW.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW.conf) |
+| **Selective proxy** | Connect directly to mainland services, proxy destinations on the global list, and use direct connections by default | [Across_GFW_Global.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Across_GFW_Global.conf) |
 | **Return to China** | Proxies mainland China media services and connects other traffic directly | [Back_CN.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Back_CN.conf) |
+| **Home network** | Proxy home network traffic and connect directly elsewhere | [Go_Home.conf](https://raw.githubusercontent.com/uxudjs/Shadowrocket/refs/heads/main/Go_Home.conf) |
+
+Both Across profiles use `RES` for AI rules. Configure a node or policy group with that name, or replace it with an existing policy. Public profiles disable MITM by default and contain no certificates or passwords.
+
+For `Go_Home`, choose a node that can reach your home network. It proxies `192.168.0.0/16` and the `home.arpa`, `lan`, and `intranet` suffixes. Adjust the routes if the local subnet overlaps.
 
 ### Rule Subscriptions
 
