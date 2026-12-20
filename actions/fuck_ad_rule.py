@@ -15,11 +15,60 @@ OUTPUT_FILES = [
     "lists/fuck_ad_sr.list"
 ]
 
-# Keep WeChat's DNS endpoints reachable when upstream lists block custom DNS.
-WECHAT_DNS_HOSTS = {
+# Exclude only these DNS and routing hosts from upstream ad rules.
+# Compare full names so that separate ad and tracking rules remain intact.
+DNS_EXCLUSIONS = {
     "aedns.weixin.qq.com",
+    "amdc.alipay.com",
+    "amdcopen.m.taobao.com",
+    "apidns.kwd.inkuai.com",
+    "dig.bdurl.net",
+    "dig.zjurl.cn",
+    "dns.jd.com",
+    "dns.qiyipic.iqiyi.com",
+    "dns.weibo.cn",
     "dns.weixin.qq.com",
     "dns.weixin.qq.com.cn",
+    "doh.dns.apple.com",
+    "doh.iqiyi.com",
+    "doh.ptqy.gitv.tv",
+    "dotserver.douyucdn.cn",
+    "hdns.ksyun.com",
+    "httpdns-api.aliyuncs.com",
+    "httpdns-browser.platform.dbankcloud.cn",
+    "httpdns-sc.aliyuncs.com",
+    "httpdns-sdk.n.netease.com",
+    "httpdns.alicdn.com",
+    "httpdns.baidu.com",
+    "httpdns.baidubce.com",
+    "httpdns.bcelive.com",
+    "httpdns.bilivideo.com",
+    "httpdns.browser.miui.com",
+    "httpdns.c.cdnhwc2.com",
+    "httpdns.cctv.com",
+    "httpdns.danuoyi.tbcache.com",
+    "httpdns.gslb.yy.com",
+    "httpdns.huaweicloud.com",
+    "httpdns.kg.qq.com",
+    "httpdns.kwd.inkuai.com",
+    "httpdns.meituan.com",
+    "httpdns.music.163.com",
+    "httpdns.n.netease.com",
+    "httpdns.n.shifen.com",
+    "httpdns.ocloud.heytapmobi.com",
+    "httpdns.ocloud.oppomobile.com",
+    "httpdns.platform.dbankcloud.cn",
+    "httpdns.platform.dbankcloud.com",
+    "httpdns.pro",
+    "httpdns.push.oppomobile.com",
+    "httpdns.volcengineapi.com",
+    "httpdns.yunxindns.com",
+    "httpdns.zybang.com",
+    "httpdns1.cc.cdnhwc5.com",
+    "httpsdns.baidu.com",
+    "lofter.httpdns.c.163.com",
+    "music.httpdns.c.163.com",
+    "resolver.gslb.mi-idc.com",
 }
 
 README_PATH = "README.md"
@@ -86,7 +135,7 @@ def normalize_rule_line(line: str) -> str:
     rule = line.strip()
     fields = rule.split(",", 2)
     if (len(fields) >= 2 and fields[0].strip().upper() in {"DOMAIN", "DOMAIN-SUFFIX"}
-            and fields[1].strip().lower().rstrip(".") in WECHAT_DNS_HOSTS):
+            and fields[1].strip().lower().rstrip(".") in DNS_EXCLUSIONS):
         return ""
     return rule
 

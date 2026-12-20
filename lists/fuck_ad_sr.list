@@ -1,5 +1,5 @@
 # Updated time: 2026-12-20
-# Total rules: 244526
+# Total rules: 244478
 # Thanks: adrules.top and anti-ad.net
 
 DOMAIN-SUFFIX,0.avmarket.rs
@@ -15349,8 +15349,6 @@ DOMAIN-SUFFIX,amcdn.vn
 DOMAIN-SUFFIX,amcgns.giesswein.com
 DOMAIN-SUFFIX,amcraahmou.com
 DOMAIN-SUFFIX,amcraoizaqijs.site
-DOMAIN-SUFFIX,amdc.alipay.com
-DOMAIN-SUFFIX,amdcopen.m.taobao.com
 DOMAIN-SUFFIX,amdcrooc.in
 DOMAIN-SUFFIX,amdcwiptibfy.in
 DOMAIN-SUFFIX,amebanlukas.cfd
@@ -20435,7 +20433,6 @@ DOMAIN-SUFFIX,apiconnect.tudoparafiscalecontrole.com.br
 DOMAIN-SUFFIX,apiculalukan.cyou
 DOMAIN-SUFFIX,apicularesters.com
 DOMAIN-SUFFIX,apidata.info
-DOMAIN-SUFFIX,apidns.kwd.inkuai.com
 DOMAIN-SUFFIX,apiecelee.com
 DOMAIN-SUFFIX,apien.consejosyrecetas.com
 DOMAIN-SUFFIX,apifb.mustedu.com
@@ -54861,11 +54858,9 @@ DOMAIN-SUFFIX,diffusionsubletunnamed.com
 DOMAIN-SUFFIX,difice-milton.com
 DOMAIN-SUFFIX,difnxm.cn
 DOMAIN-SUFFIX,difucyvkjayoc.space
-DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,dig.lianjia.com
 DOMAIN-SUFFIX,dig.qbao.com
 DOMAIN-SUFFIX,dig.ultimedia.com
-DOMAIN-SUFFIX,dig.zjurl.cn
 DOMAIN-SUFFIX,digeneaoctrois.com
 DOMAIN-SUFFIX,digestiondrawer.com
 DOMAIN-SUFFIX,diggerscolarinhoarse.cfd
@@ -56283,10 +56278,7 @@ DOMAIN-SUFFIX,dns-tunnel-check.googlezip.net.iberostar.com
 DOMAIN-SUFFIX,dns-upload.com
 DOMAIN-SUFFIX,dns.0pengl.com
 DOMAIN-SUFFIX,dns.chuzushijian.cn
-DOMAIN-SUFFIX,dns.jd.com
 DOMAIN-SUFFIX,dns.m.sm.cn
-DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
-DOMAIN-SUFFIX,dns.weibo.cn
 DOMAIN-SUFFIX,dns.ximalaya.com
 DOMAIN-SUFFIX,dns1.rottne.com
 DOMAIN-SUFFIX,dns2.net1.it
@@ -56437,9 +56429,6 @@ DOMAIN-SUFFIX,dogtreats.muttyprints.com
 DOMAIN-SUFFIX,dogwood96.com
 DOMAIN-SUFFIX,doh-gov.ph
 DOMAIN-SUFFIX,doh.cq0.co
-DOMAIN-SUFFIX,doh.dns.apple.com
-DOMAIN-SUFFIX,doh.iqiyi.com
-DOMAIN-SUFFIX,doh.ptqy.gitv.tv
 DOMAIN-SUFFIX,dohaunting.com
 DOMAIN-SUFFIX,dohihf.com
 DOMAIN-SUFFIX,dohpmggs.com
@@ -56709,7 +56698,6 @@ DOMAIN-SUFFIX,dotmailer-surveys.com
 DOMAIN-SUFFIX,dotmetrics.net
 DOMAIN-SUFFIX,dotmore.com.tw
 DOMAIN-SUFFIX,dotomi.com
-DOMAIN-SUFFIX,dotserver.douyucdn.cn
 DOMAIN-SUFFIX,dotshellmain.com
 DOMAIN-SUFFIX,dotshxfthymsg.site
 DOMAIN-SUFFIX,dotsonian.org
@@ -85593,7 +85581,6 @@ DOMAIN-SUFFIX,hdnagl.womensecret.com
 DOMAIN-SUFFIX,hdnespmycyypw.site
 DOMAIN-SUFFIX,hdnewporn.com
 DOMAIN-SUFFIX,hdnin.blissy.com
-DOMAIN-SUFFIX,hdns.ksyun.com
 DOMAIN-SUFFIX,hdnse.newtonbaby.com
 DOMAIN-SUFFIX,hdnthowwkeibx.online
 DOMAIN-SUFFIX,hdo0zseqy.com
@@ -88304,43 +88291,11 @@ DOMAIN-SUFFIX,http-www-espn-com20.net.mydays.de
 DOMAIN-SUFFIX,http-www-siicex-gob-pe.net.mydays.de
 DOMAIN-SUFFIX,httpaccess.com
 DOMAIN-SUFFIX,httpads.com
-DOMAIN-SUFFIX,httpdns-api.aliyuncs.com
-DOMAIN-SUFFIX,httpdns-browser.platform.dbankcloud.cn
-DOMAIN-SUFFIX,httpdns-sc.aliyuncs.com
-DOMAIN-SUFFIX,httpdns-sdk.n.netease.com
-DOMAIN-SUFFIX,httpdns.alicdn.com
-DOMAIN-SUFFIX,httpdns.baidu.com
-DOMAIN-SUFFIX,httpdns.baidubce.com
-DOMAIN-SUFFIX,httpdns.bcelive.com
-DOMAIN-SUFFIX,httpdns.bilivideo.com
-DOMAIN-SUFFIX,httpdns.browser.miui.com
-DOMAIN-SUFFIX,httpdns.c.cdnhwc2.com
-DOMAIN-SUFFIX,httpdns.cctv.com
-DOMAIN-SUFFIX,httpdns.danuoyi.tbcache.com
-DOMAIN-SUFFIX,httpdns.gslb.yy.com
-DOMAIN-SUFFIX,httpdns.huaweicloud.com
-DOMAIN-SUFFIX,httpdns.kg.qq.com
-DOMAIN-SUFFIX,httpdns.kwd.inkuai.com
-DOMAIN-SUFFIX,httpdns.meituan.com
-DOMAIN-SUFFIX,httpdns.music.163.com
-DOMAIN-SUFFIX,httpdns.n.netease.com
-DOMAIN-SUFFIX,httpdns.n.shifen.com
-DOMAIN-SUFFIX,httpdns.ocloud.heytapmobi.com
-DOMAIN-SUFFIX,httpdns.ocloud.oppomobile.com
-DOMAIN-SUFFIX,httpdns.platform.dbankcloud.cn
-DOMAIN-SUFFIX,httpdns.platform.dbankcloud.com
-DOMAIN-SUFFIX,httpdns.pro
-DOMAIN-SUFFIX,httpdns.push.oppomobile.com
-DOMAIN-SUFFIX,httpdns.volcengineapi.com
-DOMAIN-SUFFIX,httpdns.yunxindns.com
-DOMAIN-SUFFIX,httpdns.zybang.com
-DOMAIN-SUFFIX,httpdns1.cc.cdnhwc5.com
 DOMAIN-SUFFIX,httpool.com
 DOMAIN-SUFFIX,httpring.qq.com
 DOMAIN-SUFFIX,https-encrypted-google-com84.net.mydays.de
 DOMAIN-SUFFIX,https-ticketnotice.com
 DOMAIN-SUFFIX,httpsd.info
-DOMAIN-SUFFIX,httpsdns.baidu.com
 DOMAIN-SUFFIX,httpshttp-www-googlehiphop-com-38.net.mydays.de
 DOMAIN-SUFFIX,httpsjs.com
 DOMAIN-SUFFIX,httpwwwadserver.com
@@ -113332,7 +113287,6 @@ DOMAIN-SUFFIX,lofnbkftlranu.site
 DOMAIN-SUFFIX,lofo3l15c674.platform.replai.io
 DOMAIN-SUFFIX,lofsblip.misantoremedio.com
 DOMAIN-SUFFIX,loft-analytics.gtmcapital.com.br
-DOMAIN-SUFFIX,lofter.httpdns.c.163.com
 DOMAIN-SUFFIX,loftergunyahbolo.cyou
 DOMAIN-SUFFIX,loftilywhup.com
 DOMAIN-SUFFIX,loftmentiple.com
@@ -131239,7 +131193,6 @@ DOMAIN-SUFFIX,mushroomreclaimschnapps.com
 DOMAIN-SUFFIX,mushywaste.com
 DOMAIN-SUFFIX,mushyyoung.com
 DOMAIN-SUFFIX,music.getyesappz1.com
-DOMAIN-SUFFIX,music.httpdns.c.163.com
 DOMAIN-SUFFIX,music.myappzcenter.com
 DOMAIN-SUFFIX,music.tunecore.com
 DOMAIN-SUFFIX,music611.com
@@ -154386,7 +154339,6 @@ DOMAIN-SUFFIX,resolution.taxdefensenetwork.com
 DOMAIN-SUFFIX,resolutionmeasures.com
 DOMAIN-SUFFIX,resolveflashdigitalunlimited.com
 DOMAIN-SUFFIX,resolvepliantcannot.com
-DOMAIN-SUFFIX,resolver.gslb.mi-idc.com
 DOMAIN-SUFFIX,resolver.msg.global.xiaomi.net.iberostar.com
 DOMAIN-SUFFIX,resolvingserver.com
 DOMAIN-SUFFIX,reson8.com

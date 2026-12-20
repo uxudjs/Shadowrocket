@@ -1,7 +1,7 @@
 import unittest
 
 from check_rule_counts import LISTS, count_rules, parse_approvals, verify
-from fuck_ad_rule import merge_and_deduplicate_rules
+from fuck_ad_rule import DNS_EXCLUSIONS, merge_and_deduplicate_rules
 
 
 def sample(n):
@@ -14,6 +14,23 @@ def readme(label, n):
 
 
 class RuleUpdateTest(unittest.TestCase):
+    def test_app_dns_exclusions_across_sources(self):
+        self.assertTrue({
+            "httpdns.bilivideo.com", "httpdns.music.163.com", "dns.jd.com",
+            "dig.bdurl.net", "amdc.alipay.com", "doh.dns.apple.com",
+        }.issubset(DNS_EXCLUSIONS))
+        sources = [
+            [f"DOMAIN-SUFFIX,{host}" for host in DNS_EXCLUSIONS],
+            [f"domain, {host.upper()}.,REJECT" for host in DNS_EXCLUSIONS],
+        ]
+        self.assertEqual(merge_and_deduplicate_rules(sources), [])
+
+    def test_dns_exclusions_are_exact_and_domain_only(self):
+        keep = ["DOMAIN,ad.dns.jd.com", "DOMAIN-SUFFIX,notdns.jd.com",
+                "DOMAIN-SUFFIX,dns.jd.com.example", "DOMAIN-KEYWORD,dns.jd.com",
+                "DOMAIN-SUFFIX,dns.ximalaya.com", "DOMAIN-SUFFIX,ad.weibo.cn"]
+        self.assertEqual(merge_and_deduplicate_rules([keep, keep]), sorted(keep))
+
     def test_wechat_dns_exclusions(self):
         sources = [
             ["DOMAIN-SUFFIX,aedns.weixin.qq.com", "DOMAIN-SUFFIX,dns.weixin.qq.com",
