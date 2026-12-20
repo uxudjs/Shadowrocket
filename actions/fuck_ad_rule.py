@@ -15,6 +15,13 @@ OUTPUT_FILES = [
     "lists/fuck_ad_sr.list"
 ]
 
+# Keep WeChat's DNS endpoints reachable when upstream lists block custom DNS.
+WECHAT_DNS_HOSTS = {
+    "aedns.weixin.qq.com",
+    "dns.weixin.qq.com",
+    "dns.weixin.qq.com.cn",
+}
+
 README_PATH = "README.md"
 
 HTTP_TIMEOUT_SECONDS = 60
@@ -77,6 +84,10 @@ def normalize_rule_line(line: str) -> str:
     if line is None:
         return ""
     rule = line.strip()
+    fields = rule.split(",", 2)
+    if (len(fields) >= 2 and fields[0].strip().upper() in {"DOMAIN", "DOMAIN-SUFFIX"}
+            and fields[1].strip().lower().rstrip(".") in WECHAT_DNS_HOSTS):
+        return ""
     return rule
 
 def merge_and_deduplicate_rules(multi_source_lines: List[List[str]]) -> List[str]:

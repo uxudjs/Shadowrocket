@@ -1,6 +1,7 @@
 import unittest
 
 from check_rule_counts import LISTS, count_rules, parse_approvals, verify
+from fuck_ad_rule import merge_and_deduplicate_rules
 
 
 def sample(n):
@@ -13,6 +14,19 @@ def readme(label, n):
 
 
 class RuleUpdateTest(unittest.TestCase):
+    def test_wechat_dns_exclusions(self):
+        sources = [
+            ["DOMAIN-SUFFIX,aedns.weixin.qq.com", "DOMAIN-SUFFIX,dns.weixin.qq.com",
+             "DOMAIN-SUFFIX,ad.weixin.qq.com", "DOMAIN,other.dns.weixin.qq.com"],
+            ["DOMAIN-SUFFIX,dns.weixin.qq.com", "DOMAIN-SUFFIX,dns.weixin.qq.com.cn",
+             "DOMAIN, DNS.WeiXin.QQ.Com.,REJECT", "DOMAIN-SUFFIX,as.weixin.qq.com"],
+        ]
+        self.assertEqual(merge_and_deduplicate_rules(sources), [
+            "DOMAIN,other.dns.weixin.qq.com",
+            "DOMAIN-SUFFIX,ad.weixin.qq.com",
+            "DOMAIN-SUFFIX,as.weixin.qq.com",
+        ])
+
     def test_normal_updates(self):
         for label, _, _ in LISTS:
             for n in (81, 100, 125):

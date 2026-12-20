@@ -1,5 +1,5 @@
-# Updated time: 2026-12-19
-# Total rules: 244529
+# Updated time: 2026-12-20
+# Total rules: 244526
 # Thanks: adrules.top and anti-ad.net
 
 DOMAIN-SUFFIX,0.avmarket.rs
@@ -12806,7 +12806,6 @@ DOMAIN-SUFFIX,aecpm.alicdn.com
 DOMAIN-SUFFIX,aed08832da.com
 DOMAIN-SUFFIX,aedge.roche.com
 DOMAIN-SUFFIX,aedilealumnae.cyou
-DOMAIN-SUFFIX,aedns.weixin.qq.com
 DOMAIN-SUFFIX,aeeg5idiuenbi7erger.com
 DOMAIN-SUFFIX,aeethbxljqnet.site
 DOMAIN-SUFFIX,aeewjq.dr-vegefru.com
@@ -56288,8 +56287,6 @@ DOMAIN-SUFFIX,dns.jd.com
 DOMAIN-SUFFIX,dns.m.sm.cn
 DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
 DOMAIN-SUFFIX,dns.weibo.cn
-DOMAIN-SUFFIX,dns.weixin.qq.com
-DOMAIN-SUFFIX,dns.weixin.qq.com.cn
 DOMAIN-SUFFIX,dns.ximalaya.com
 DOMAIN-SUFFIX,dns1.rottne.com
 DOMAIN-SUFFIX,dns2.net1.it
