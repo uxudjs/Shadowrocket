@@ -1,5 +1,5 @@
-# Updated time: 2026-12-22
-# Total rules: 52344
+# Updated time: 2026-12-23
+# Total rules: 52341
 # Thanks: whatshub.top
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -64,6 +64,7 @@ DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
@@ -4484,6 +4485,8 @@ DOMAIN-SUFFIX,firewire.eu
 DOMAIN-SUFFIX,fitgroup.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flhimalayandn.com
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,fliggy.hk
@@ -9411,6 +9414,7 @@ DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steampp.net
 DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,sto-express.com
 DOMAIN-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net
@@ -10876,6 +10880,7 @@ DOMAIN-SUFFIX,uniontech.com
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,univod.cn
@@ -25467,7 +25472,6 @@ IP-CIDR,103.200.228.0/24
 IP-CIDR,103.200.228.0/24,no-resolve
 IP-CIDR,103.200.232.0/23
 IP-CIDR,103.200.232.0/23,no-resolve
-IP-CIDR,103.200.232.0/24,no-resolve
 IP-CIDR,103.200.234.0/24
 IP-CIDR,103.200.234.0/24,no-resolve
 IP-CIDR,103.200.52.0/22
@@ -28297,7 +28301,6 @@ IP-CIDR,103.79.208.0/21
 IP-CIDR,103.79.208.0/21,no-resolve
 IP-CIDR,103.79.228.0/23
 IP-CIDR,103.79.228.0/23,no-resolve
-IP-CIDR,103.79.229.0/24,no-resolve
 IP-CIDR,103.79.24.0/21
 IP-CIDR,103.79.24.0/21,no-resolve
 IP-CIDR,103.79.24.0/22
@@ -30602,7 +30605,6 @@ IP-CIDR,112.73.116.0/24
 IP-CIDR,112.73.116.0/24,no-resolve
 IP-CIDR,112.73.118.0/23
 IP-CIDR,112.73.118.0/23,no-resolve
-IP-CIDR,112.73.118.0/24,no-resolve
 IP-CIDR,112.73.120.0/21
 IP-CIDR,112.73.120.0/21,no-resolve
 IP-CIDR,112.73.128.0/17
@@ -30918,7 +30920,6 @@ IP-CIDR,114.112.96.0/21,no-resolve
 IP-CIDR,114.113.0.0/16
 IP-CIDR,114.113.0.0/16,no-resolve
 IP-CIDR,114.113.0.0/17,no-resolve
-IP-CIDR,114.113.112.0/20,no-resolve
 IP-CIDR,114.113.120.0/21
 IP-CIDR,114.113.120.0/21,no-resolve
 IP-CIDR,114.113.128.0/21,no-resolve
@@ -31795,7 +31796,6 @@ IP-CIDR,117.134.128.0/18
 IP-CIDR,117.134.128.0/18,no-resolve
 IP-CIDR,117.134.212.0/23
 IP-CIDR,117.134.212.0/23,no-resolve
-IP-CIDR,117.134.218.0/23,no-resolve
 IP-CIDR,117.134.222.0/23
 IP-CIDR,117.134.222.0/23,no-resolve
 IP-CIDR,117.134.232.0/22
@@ -37904,7 +37904,6 @@ IP-CIDR,202.57.196.0/22,no-resolve
 IP-CIDR,202.57.200.0/22
 IP-CIDR,202.57.200.0/22,no-resolve
 IP-CIDR,202.57.200.0/23,no-resolve
-IP-CIDR,202.57.202.0/24,no-resolve
 IP-CIDR,202.57.204.0/23
 IP-CIDR,202.57.204.0/23,no-resolve
 IP-CIDR,202.57.206.0/23,no-resolve
@@ -41142,7 +41141,6 @@ IP-CIDR,211.144.12.0/22,no-resolve
 IP-CIDR,211.144.120.0/21
 IP-CIDR,211.144.120.0/21,no-resolve
 IP-CIDR,211.144.128.0/19
-IP-CIDR,211.144.16.0/22,no-resolve
 IP-CIDR,211.144.16.0/24,no-resolve
 IP-CIDR,211.144.18.0/23,no-resolve
 IP-CIDR,211.144.192.0/18
@@ -50551,7 +50549,6 @@ IP-CIDR6,240a:a010::/28,no-resolve
 IP-CIDR6,240a:a020::/30,no-resolve
 IP-CIDR6,240a:a024::/31,no-resolve
 IP-CIDR6,240a:a026::/32,no-resolve
-IP-CIDR6,240a:a027:190::/48,no-resolve
 IP-CIDR6,240a:a027:1::/48,no-resolve
 IP-CIDR6,240a:a027:2::/47,no-resolve
 IP-CIDR6,240a:a031::/32,no-resolve
