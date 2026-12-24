@@ -1,5 +1,5 @@
-# Updated time: 2026-12-23
-# Total rules: 52219
+# Updated time: 2026-12-24
+# Total rules: 52225
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -3395,6 +3395,7 @@ DOMAIN,speedtest.igennetworks.in
 DOMAIN,speedtest.ihrtelecom.com
 DOMAIN,speedtest.il.mycci.net
 DOMAIN,speedtest.ilitha.com
+DOMAIN,speedtest.ilpt.com
 DOMAIN,speedtest.image1tech.net
 DOMAIN,speedtest.imais.com.br
 DOMAIN,speedtest.imcloud.tw
@@ -3676,6 +3677,7 @@ DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
 DOMAIN,speedtest.novatelekom.com.tr
+DOMAIN,speedtest.novatio.es
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
@@ -4041,6 +4043,7 @@ DOMAIN,speedtest.vpsfree.es
 DOMAIN,speedtest.vsm.sh
 DOMAIN,speedtest.vt.mycci.net
 DOMAIN,speedtest.vuduacres.com
+DOMAIN,speedtest.vulut.com
 DOMAIN,speedtest.vyme.fr
 DOMAIN,speedtest.w-net.us
 DOMAIN,speedtest.wa.edgeix.net.au
@@ -4504,6 +4507,7 @@ DOMAIN,spt-mia.edgeuno.com
 DOMAIN,spt-noc.umal-nds.com
 DOMAIN,spt-nyc.as13786.net
 DOMAIN,spt-sjo1.edgeuno.com
+DOMAIN,spt.ipnetbroadband.com
 DOMAIN,spt.valexcloud.com
 DOMAIN,spt1.seed.net.tw
 DOMAIN,spt2.valexcloud.com
@@ -15846,6 +15850,7 @@ DOMAIN-SUFFIX,contentful.com
 DOMAIN-SUFFIX,contenthub.allstate.com
 DOMAIN-SUFFIX,contentparty.org
 DOMAIN-SUFFIX,contest.com
+DOMAIN-SUFFIX,contest.dev
 DOMAIN-SUFFIX,contestfx.com
 DOMAIN-SUFFIX,contests.twilio.com
 DOMAIN-SUFFIX,context7.com
@@ -31361,6 +31366,7 @@ DOMAIN-SUFFIX,magentoliveconference.com
 DOMAIN-SUFFIX,magentomobile.com
 DOMAIN-SUFFIX,magestic.com
 DOMAIN-SUFFIX,magic.link
+DOMAIN-SUFFIX,magic.org
 DOMAIN-SUFFIX,magicalmirai.com
 DOMAIN-SUFFIX,magicbroccoli.de
 DOMAIN-SUFFIX,magiccloak.net
