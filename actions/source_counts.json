@@ -8,15 +8,15 @@
     "https://yfamilys.com/rule/Alibaba.list": 1625,
     "https://yfamilys.com/rule/Apple.list": 1948,
     "https://yfamilys.com/rule/BiliBili.list": 125,
-    "https://yfamilys.com/rule/ByteDance.list": 27,
-    "https://yfamilys.com/rule/China.list": 10377,
-    "https://yfamilys.com/rule/ChinaIPs.list": 21097,
+    "https://yfamilys.com/rule/ByteDance.list": 1069,
+    "https://yfamilys.com/rule/China.list": 10369,
+    "https://yfamilys.com/rule/ChinaIPs.list": 21074,
     "https://yfamilys.com/rule/ChinaIPsBGP.list": 3916,
     "https://yfamilys.com/rule/ChinaMaxNoMedia.list": 12680,
     "https://yfamilys.com/rule/ChinaMedia.list": 359,
     "https://yfamilys.com/rule/ChinaNoMedia.list": 57,
     "https://yfamilys.com/rule/DouYin.list": 90,
-    "https://yfamilys.com/rule/IPs-CN.list": 10877,
+    "https://yfamilys.com/rule/IPs-CN.list": 10854,
     "https://yfamilys.com/rule/JingDong.list": 277,
     "https://yfamilys.com/rule/MeiTuan.list": 19,
     "https://yfamilys.com/rule/NetEase.list": 190,
@@ -31,16 +31,16 @@
     "https://yfamilys.com/rule/iQIYI.list": 81
   },
   "FuckAd": {
-    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 230241,
-    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 104563
+    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 230097,
+    "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 105412
   },
   "GlobalProxy": {
     "https://yfamilys.com/rule/GitHub.list": 74,
-    "https://yfamilys.com/rule/Global.list": 47566,
+    "https://yfamilys.com/rule/Global.list": 47572,
     "https://yfamilys.com/rule/GlobalMedia.list": 1670,
     "https://yfamilys.com/rule/Proxy.list": 134,
     "https://yfamilys.com/rule/ProxyMedia.list": 305,
-    "https://yfamilys.com/rule/Speedtest.list": 3592,
+    "https://yfamilys.com/rule/Speedtest.list": 3632,
     "https://yfamilys.com/rule/Telegram.list": 64
   }
 }
