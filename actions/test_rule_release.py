@@ -143,6 +143,20 @@ class ReleaseTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 gate.parse_approvals(raw, event)
 
+    def test_bytedance_reviewed_baseline_recovery(self):
+        # On 2026-12-26 the feed temporarily rose from 27 to 1069;
+        # the verified 27-rule baseline is restored by an explicit maintenance commit.
+        url = next(url for url in china_max_rule.RULE_URLS if url.endswith("/ByteDance.list"))
+        key = gate.source_key("ChinaMax", url)
+        with self.assertRaisesRegex(ValueError, "source drop"):
+            gate.verify_sources("ChinaMax", {url: 1069}, {url: 27}, {})
+        reviewed = gate.parse_approvals(f"{key}=27", "workflow_dispatch")
+        gate.verify_sources("ChinaMax", {url: 1069}, {url: 27}, reviewed)
+        gate.verify_sources("ChinaMax", {url: 27}, {url: 27}, {})
+        gate.verify_sources("ChinaMax", {url: 27}, {url: 26}, {})
+        with self.assertRaisesRegex(ValueError, "source drop"):
+            gate.verify_sources("ChinaMax", {url: 27}, {url: 21}, {})
+
     def test_matching_totals_cannot_hide_bad_rules_or_duplicates(self):
         for bad in ("error,try later", "DOMAIN,", "DOMAIN,a..b", "IP-CIDR6,1.2.3.4/32", rules(1)[0]):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
