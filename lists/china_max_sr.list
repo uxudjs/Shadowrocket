@@ -1,5 +1,5 @@
-# Updated time: 2026-12-27
-# Total rules: 52320
+# Updated time: 2026-12-29
+# Total rules: 52325
 # Thanks: whatshub.top
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -468,8 +468,10 @@ DOMAIN-SUFFIX,123294.com
 DOMAIN-SUFFIX,123624.com
 DOMAIN-SUFFIX,123641.com
 DOMAIN-SUFFIX,12365auto.com
+DOMAIN-SUFFIX,123684.com
 DOMAIN-SUFFIX,123842.com
 DOMAIN-SUFFIX,123860.com
+DOMAIN-SUFFIX,123865.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
@@ -3989,6 +3991,7 @@ DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
 DOMAIN-SUFFIX,downcc.com
 DOMAIN-SUFFIX,download.developer.apple.com
+DOMAIN-SUFFIX,download.windowsupdate.com
 DOMAIN-SUFFIX,downloadsforipod.com
 DOMAIN-SUFFIX,downxia.com
 DOMAIN-SUFFIX,downyi.com
@@ -9391,6 +9394,7 @@ DOMAIN-SUFFIX,sslawy.com
 DOMAIN-SUFFIX,sslibrary.com
 DOMAIN-SUFFIX,sspai.com
 DOMAIN-SUFFIX,ssports.com
+DOMAIN-SUFFIX,ssrcdn.com
 DOMAIN-SUFFIX,stage1st.com
 DOMAIN-SUFFIX,starbaby.cc
 DOMAIN-SUFFIX,starbaby.com
@@ -41468,6 +41472,7 @@ IP-CIDR,211.90.216.0/21
 IP-CIDR,211.90.216.0/21,no-resolve
 IP-CIDR,211.90.224.0/19
 IP-CIDR,211.90.224.0/19,no-resolve
+IP-CIDR,211.91.0.0/17
 IP-CIDR,211.91.0.0/18
 IP-CIDR,211.91.0.0/18,no-resolve
 IP-CIDR,211.91.120.0/21
