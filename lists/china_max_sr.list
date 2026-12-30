@@ -1,5 +1,5 @@
-# Updated time: 2026-12-29
-# Total rules: 52325
+# Updated time: 2026-12-30
+# Total rules: 52324
 # Thanks: whatshub.top
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -35669,7 +35669,6 @@ IP-CIDR,165.154.112.0/20,no-resolve
 IP-CIDR,165.154.128.0/18,no-resolve
 IP-CIDR,165.154.192.0/19,no-resolve
 IP-CIDR,165.156.30.0/24,no-resolve
-IP-CIDR,165.99.4.0/24
 IP-CIDR,165.99.4.0/24,no-resolve
 IP-CIDR,166.111.0.0/16
 IP-CIDR,166.111.0.0/16,no-resolve

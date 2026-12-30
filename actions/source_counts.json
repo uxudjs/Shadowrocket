@@ -16,7 +16,7 @@
     "https://yfamilys.com/rule/ChinaMedia.list": 359,
     "https://yfamilys.com/rule/ChinaNoMedia.list": 57,
     "https://yfamilys.com/rule/DouYin.list": 90,
-    "https://yfamilys.com/rule/IPs-CN.list": 10856,
+    "https://yfamilys.com/rule/IPs-CN.list": 10855,
     "https://yfamilys.com/rule/JingDong.list": 277,
     "https://yfamilys.com/rule/MeiTuan.list": 19,
     "https://yfamilys.com/rule/NetEase.list": 190,
@@ -31,7 +31,7 @@
     "https://yfamilys.com/rule/iQIYI.list": 81
   },
   "FuckAd": {
-    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 233435,
+    "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adrules.list": 233169,
     "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt": 107215
   },
   "GlobalProxy": {
