@@ -1,5 +1,5 @@
-# Updated time: 2026-12-31
-# Total rules: 52300
+# Updated time: 2027-01-01
+# Total rules: 52305
 # Thanks: yfamilys.com
 
 DOMAIN,1010.hkspeedtest.com
@@ -34,6 +34,7 @@ DOMAIN,ahrefscomscreenshot-3b70.kxcdn.com
 DOMAIN,airspeed.airwavesinternet.com
 DOMAIN,ajax.cat.net
 DOMAIN,ajax.microsoft.com
+DOMAIN,ak.dropmail.icu
 DOMAIN,ak.sail-horizon.com
 DOMAIN,akrd-speedtest.loni.org
 DOMAIN,albuquerque-speedtest.sacredwindcommunications.com
@@ -2634,6 +2635,7 @@ DOMAIN,speedme.ir
 DOMAIN,speedminas.wifiguay.es
 DOMAIN,speedmum.n-tel.in
 DOMAIN,speednet-atn.brsserver.com.br
+DOMAIN,speednet-jutaitelecom.brsserver.com.br
 DOMAIN,speednet.brsserver.com.br
 DOMAIN,speednetbc.brsserver.com.br
 DOMAIN,speednld.phoenixnap.com
@@ -5404,6 +5406,7 @@ DOMAIN,waitlisted.co
 DOMAIN,wandi-6402.kxcdn.com
 DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
+DOMAIN,watch.tableplus.com
 DOMAIN,waw-rtr1.guwin.us
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,wctour-images.worldchess.com
@@ -27415,6 +27418,7 @@ DOMAIN-SUFFIX,instructure-uploads-apse2.s3.ap-southeast-2.amazonaws.com
 DOMAIN-SUFFIX,instructure.com
 DOMAIN-SUFFIX,insuedthueringen.de
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -42910,6 +42914,7 @@ DOMAIN-SUFFIX,starofmysore.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starryai.com
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu

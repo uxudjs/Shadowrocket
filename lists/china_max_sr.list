@@ -1,5 +1,5 @@
-# Updated time: 2026-12-31
-# Total rules: 52344
+# Updated time: 2027-01-01
+# Total rules: 52346
 # Thanks: whatshub.top
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -153,6 +153,7 @@ DOMAIN,cvws.icloud-content.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com
@@ -4252,6 +4253,7 @@ DOMAIN-SUFFIX,eedzvv.com
 DOMAIN-SUFFIX,eefcdn.com
 DOMAIN-SUFFIX,eefocus.com
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,eghimalayanak.com
 DOMAIN-SUFFIX,egsea.com
@@ -7955,6 +7957,7 @@ DOMAIN-SUFFIX,nfoservers.com
 DOMAIN-SUFFIX,nfpeople.com
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,ngarihealth.com
 DOMAIN-SUFFIX,nghmesc.com
 DOMAIN-SUFFIX,nhcilab.com
 DOMAIN-SUFFIX,nia-teams.com
@@ -27033,7 +27036,6 @@ IP-CIDR,103.35.180.0/22
 IP-CIDR,103.35.180.0/22,no-resolve
 IP-CIDR,103.35.220.0/22
 IP-CIDR,103.35.220.0/22,no-resolve
-IP-CIDR,103.35.254.0/24
 IP-CIDR,103.35.254.0/24,no-resolve
 IP-CIDR,103.35.32.0/20
 IP-CIDR,103.35.32.0/20,no-resolve
@@ -29926,6 +29928,7 @@ IP-CIDR,110.204.0.0/14,no-resolve
 IP-CIDR,110.208.0.0/12
 IP-CIDR,110.208.0.0/12,no-resolve
 IP-CIDR,110.211.0.0/16,no-resolve
+IP-CIDR,110.211.0.0/22
 IP-CIDR,110.211.0.0/23
 IP-CIDR,110.211.0.0/23,no-resolve
 IP-CIDR,110.218.0.0/15
@@ -34312,7 +34315,6 @@ IP-CIDR,138.113.236.0/23,no-resolve
 IP-CIDR,138.113.242.0/24,no-resolve
 IP-CIDR,138.113.30.0/24
 IP-CIDR,138.113.30.0/24,no-resolve
-IP-CIDR,138.113.40.0/24
 IP-CIDR,138.113.40.0/24,no-resolve
 IP-CIDR,138.113.59.0/24
 IP-CIDR,138.113.59.0/24,no-resolve
