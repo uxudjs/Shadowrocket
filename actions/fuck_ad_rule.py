@@ -67,15 +67,22 @@ DNS_EXCLUSIONS = {
 }
 
 
+# Browser phishing/malware protection is not advertising.
+SAFETY_EXCLUSIONS = {
+    "safebrowsing.googleapis.com",
+    "safebrowsing.urlsec.qq.com",
+}
+
+
 def keep_rule(rule):
     fields = rule.split(",", 2)
     return not (fields[0].strip().upper() in {"DOMAIN", "DOMAIN-SUFFIX"}
-                and fields[1].strip().lower().rstrip(".") in DNS_EXCLUSIONS)
+                and fields[1].strip().lower().rstrip(".") in (DNS_EXCLUSIONS | SAFETY_EXCLUSIONS))
 
 
 def generate():
     sources = read_sources(RULE_URLS, fetch_lines_from_url, keep=keep_rule)
-    return render(sources, "adrules.top and anti-ad.net")
+    return render(sources, "adrules.top and anti-ad.net", compact=True)
 
 
 def main():

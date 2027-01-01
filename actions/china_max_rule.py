@@ -36,7 +36,7 @@ OUTPUT_FILES = [
 
 def generate():
     sources = read_sources(RULE_URLS, fetch_lines_from_url)
-    return render(sources, "whatshub.top")
+    return render(sources, "whatshub.top", compact=True)
 
 
 def main():

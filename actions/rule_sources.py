@@ -119,10 +119,40 @@ def read_sources(urls, fetch, *, ai=False, keep=None):
     return sources
 
 
-def render(sources, thanks, lines=None):
+def compact_domain_rules(rules):
+    """Remove only domain entries covered by a broader suffix in one policy list.
+
+    No changes to IP, ASN, keyword, user-agent, or explicitly ordered rules.
+    Source counts are measured before compaction for independent release gates.
+    """
+    def domain(rule):
+        fields = [field.strip() for field in rule.split(",")]
+        if len(fields) != 2 or fields[0].upper() not in {"DOMAIN", "DOMAIN-SUFFIX"}:
+            return None
+        return fields[0].upper(), fields[1].lower().rstrip(".")
+
+    domains = {rule: domain(rule) for rule in rules}
+    suffixes = {entry[1] for entry in domains.values()
+                if entry and entry[0] == "DOMAIN-SUFFIX"}
+    result = []
+    for rule, entry in domains.items():
+        if entry:
+            kind, host = entry
+            labels = host.split(".")
+            start = 0 if kind == "DOMAIN" else 1
+            if any(".".join(labels[index:]) in suffixes
+                   for index in range(start, len(labels))):
+                continue
+        result.append(rule)
+    return result
+
+
+def render(sources, thanks, lines=None, *, compact=False):
     counts = {url: len(rules) for url, rules in sources.items()}
     if lines is None:
         lines = sorted(set().union(*sources.values()))
+        if compact:
+            lines = compact_domain_rules(lines)
     total = sum(1 for line in lines if line and not line.startswith("#"))
     date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     header = [f"# Updated time: {date}", f"# Total rules: {total}", f"# Thanks: {thanks}", ""]

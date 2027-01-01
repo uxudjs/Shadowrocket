@@ -10,7 +10,5 @@ DOMAIN,api-adservices.apple.com,REJECT
 DOMAIN,books-analytics-events.apple.com,REJECT
 DOMAIN,weather-analytics-events.apple.com,REJECT
 
-# > SafariPrivacy
-DOMAIN,safebrowsing.urlsec.qq.com,REJECT
-DOMAIN,safebrowsing.googleapis.com,REJECT
+# > Crash reporting (not Safari Safe Browsing)
 DOMAIN,e.crashlytics.com,REJECT
